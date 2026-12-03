@@ -1,134 +1,75 @@
-# Site basics
-title: "Luxe Cultura"
-subtitle: "Luxury Fashion & Lifestyle Guides"
-description: "Discover luxury fashion, designer style tips, beauty picks and lifestyle inspiration. Luxe Cultura brings you honest guides for refined everyday living."
-url: "https://luxecultura.com/"
+# ---------------------------------------------------------------------------
+# Luxe Cultura — site configuration
+# Theme: Minima (GitHub Pages built-in) with a custom editorial stylesheet
+# ---------------------------------------------------------------------------
+
+title: "Luxe Cultura | Luxury Style, Gifts & Lifestyle Guides"
+short_title: "Luxe Cultura"
+description: "Luxury style inspiration, thoughtful gift ideas and lifestyle guides. Luxe Cultura explores refined living with honest, well-researched advice."
+slogan: "Where luxury meets culture."
+keywords: "luxury lifestyle blog, quiet luxury style, luxury gift ideas, capsule wardrobe, sustainable luxury, luxury fashion trends"
+
+url: "https://luxecultura.com"
 baseurl: ""
-author: "tecqmate"
+lang: "en"
+
+author:
+  name: "Arvind Sharma"
+  bio: "Arvind Sharma writes about luxury style, thoughtful gifting and refined everyday living from Mumbai. Luxe Cultura focuses on honest, well-researched advice rather than hype."
+  location: "Mumbai, India"
+
+# Contact form. Create a free form at https://formspree.io and paste the
+# endpoint here (it looks like https://formspree.io/f/abcdwxyz).
+# Until it is set, the contact page shows a short "form coming soon" notice.
+contact_form_endpoint: ""
+
+# Theme
+theme: minima
+minima:
+  date_format: "%B %-d, %Y"
+
+header_pages:
+  - blog/index.html
+  - style/index.md
+  - gifts/index.md
+  - culture/index.md
+  - about.md
+  - contact.md
 
 # Build settings
 markdown: kramdown
 permalink: /blog/:title/
+timezone: Asia/Kolkata
 
-# Plugins
+kramdown:
+  input: GFM
+
 plugins:
-  - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
-  - jekyll-remote-theme
-  - jekyll-paginate-v2
+  - jekyll-feed
 
-# Pagination (jekyll-paginate-v2)
-pagination:
-  enabled: true
-  per_page: 6
-  permalink: '/page/:num/'
-  sort_field: 'date'
-  sort_reverse: true
-  trail:
-    before: 2
-    after: 2
+feed:
+  path: feed.xml
 
-# Autopages for collections
-autopages:
-  enabled: true
-  collections:
-    enabled: false
-  categories:
-    enabled: false
-  tags:
-    enabled: false
-
-# Kramdown settings (for Prism.js compatibility)
-kramdown:
-  syntax_highlighter: none
-  input: GFM
-  hard_wrap: false
-
-# Collections
-collections:
-  docs:
-    output: true
-    permalink: /docs/:path/
-
-# Defaults
 defaults:
   - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
+      author: "Arvind Sharma"
   - scope:
       path: ""
-      type: "docs"
+      type: "pages"
     values:
-      layout: "docs"
+      layout: "page"
 
-# Theme Configuration
-theme_config:
-  # Announcement Bar
-  announcement_bar:
-    enabled: false
-    id: "v1-launch"
-    message: "Minima+ v1.0 is now live with Tailwind CSS v4 support!"
-    tag: "New"
-    link_text: "Check out the changelog"
-    link_url: "/changelog/"
-    closable: true
+logo: "/assets/img/og-default.png"
 
-  # Colors (Tailwind color names)
-  colors:
-    primary: "indigo"
-    secondary: "slate"
-    accent: "amber"
-
-  # Typography
-  fonts:
-    heading: "Inter"
-    body: "Inter"
-    mono: "JetBrains Mono"
-
-  # Layout
-  layout:
-    max_width: "7xl"
-    content_width: "3xl"
-    sidebar: true
-
-  # Design Tokens (Customization)
-  tokens:
-    radius: "0.75rem"
-    font_weight_heading: "700"
-    font_weight_body: "400"
-
-  # Components visibility
-  components:
-    show_toc: true
-    show_reading_time: true
-    show_date: true
-    show_author: true
-    show_tags: true
-    show_categories: true
-
-  # Features
-  features:
-    dark_mode: true
-    search: true
-    comments: false
-
-# SEO
-seo:
-  og_image: "/assets/images/og-default.png"
-  twitter_handle: ""
-
-# Analytics (optional)
-analytics:
-  google_analytics: ""
-  plausible: ""
-
-# Exclude from build
 exclude:
   - Gemfile
   - Gemfile.lock
+  - README.md
   - node_modules
   - vendor
-  - README.md

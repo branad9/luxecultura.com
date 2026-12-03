@@ -1,0 +1,540 @@
+// ---------------------------------------------------------------------------
+// Luxe Cultura — editorial layer on top of Minima
+// ---------------------------------------------------------------------------
+
+$lc-ink: #1d1a17;
+$lc-ink-soft: #5f574d;
+$lc-paper: #faf7f2;
+$lc-paper-deep: #f1ebe1;
+$lc-accent: #9a7746;
+$lc-accent-dark: #7c5d33;
+$lc-line: #e2d8ca;
+
+body {
+  color: $lc-ink;
+  background-color: $lc-paper;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: $lc-ink;
+}
+
+p {
+  margin-bottom: 1.35rem;
+}
+
+a {
+  color: $lc-accent-dark;
+  text-decoration: none;
+
+  &:hover,
+  &:focus {
+    color: $lc-ink;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
+}
+
+blockquote {
+  border-left: 3px solid $lc-accent;
+  padding-left: 1.25rem;
+  color: $lc-ink-soft;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.3rem;
+  font-style: italic;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid $lc-line;
+}
+
+// --- Header ---------------------------------------------------------------
+
+.site-header {
+  border-top: 4px solid $lc-ink;
+  border-bottom: 1px solid $lc-line;
+  background: $lc-paper;
+  min-height: 88px;
+}
+
+.site-title,
+.site-title:visited {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: $lc-ink;
+  text-decoration: none;
+}
+
+.site-title:hover {
+  color: $lc-accent-dark;
+  text-decoration: none;
+}
+
+.site-nav {
+  .page-link {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: $lc-ink-soft;
+    text-decoration: none;
+
+    &:hover {
+      color: $lc-accent-dark;
+      text-decoration: none;
+    }
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .site-nav {
+    background-color: $lc-paper;
+    border-color: $lc-line;
+    border-radius: 0;
+
+    .page-link {
+      color: $lc-ink;
+    }
+  }
+}
+
+// --- Page shell -----------------------------------------------------------
+
+.page-content {
+  padding: 3rem 0 4.5rem;
+  flex: 1;
+}
+
+.wrapper {
+  max-width: 1040px;
+}
+
+.post {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+// --- Home -----------------------------------------------------------------
+
+.home-hero {
+  padding: 3.4rem 0 3rem;
+  border-bottom: 1px solid $lc-line;
+  margin-bottom: 2.8rem;
+}
+
+.home-hero .eyebrow,
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 1.2rem;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: $lc-accent-dark;
+}
+
+.home-hero h1 {
+  max-width: 900px;
+  margin: 0 0 1.2rem;
+  font-size: clamp(2.6rem, 6vw, 4.6rem);
+  line-height: 1.02;
+  font-weight: 500;
+}
+
+.home-hero .lede {
+  max-width: 720px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.2rem, 2.2vw, 1.55rem);
+  line-height: 1.5;
+  font-style: italic;
+  color: $lc-ink-soft;
+  margin-bottom: 0;
+}
+
+.section-title {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  margin: 3rem 0 1.4rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid $lc-line;
+  font-size: 1.9rem;
+  font-weight: 500;
+
+  span {
+    font-family: "Inter", sans-serif;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $lc-accent-dark;
+  }
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+@media screen and (max-width: 767px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.explore-card {
+  display: block;
+  height: 100%;
+  padding: 1.6rem 1.5rem 1.4rem;
+  background: #fff;
+  border: 1px solid $lc-line;
+  color: $lc-ink;
+  text-decoration: none;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+    color: $lc-ink;
+    border-color: $lc-accent;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 26px rgba(29, 26, 23, 0.06);
+  }
+
+  h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.55rem;
+    font-weight: 500;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.65;
+    color: $lc-ink-soft;
+  }
+}
+
+// --- Post lists -----------------------------------------------------------
+
+.luxe-post-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  li {
+    margin: 0;
+    padding: 1.7rem 0;
+    border-bottom: 1px solid $lc-line;
+  }
+
+  li:first-child {
+    padding-top: 0;
+  }
+
+  .post-meta {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.66rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #8a8071;
+  }
+
+  .post-link {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: 500;
+    line-height: 1.25;
+    color: $lc-ink;
+    text-decoration: none;
+
+    &:hover {
+      color: $lc-accent-dark;
+      text-decoration: none;
+    }
+  }
+
+  .post-excerpt {
+    margin: 0.5rem 0 0;
+    max-width: 720px;
+    font-size: 0.95rem;
+    color: $lc-ink-soft;
+  }
+}
+
+.empty-state {
+  max-width: 700px;
+  padding: 1.5rem 1.7rem;
+  background: #fff;
+  border: 1px solid $lc-line;
+  border-left: 3px solid $lc-accent;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.about-teaser {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid $lc-line;
+
+  p {
+    max-width: 720px;
+  }
+}
+
+// --- Article --------------------------------------------------------------
+
+.post .post-header {
+  margin-bottom: 2rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid $lc-line;
+}
+
+.post-title {
+  font-size: clamp(2.1rem, 4.5vw, 2.9rem);
+  line-height: 1.1;
+  font-weight: 500;
+}
+
+.post-meta {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #8a8071;
+}
+
+.post-content {
+  font-size: 1.05rem;
+
+  h2 {
+    margin-top: 2.6rem;
+    font-size: 1.95rem;
+  }
+
+  h3 {
+    margin-top: 2rem;
+    font-size: 1.45rem;
+  }
+
+  ul,
+  ol {
+    margin: 0 0 1.4rem 1.2rem;
+  }
+
+  li {
+    margin-bottom: 0.4rem;
+  }
+
+  table {
+    width: 100%;
+    margin: 1.8rem 0;
+    font-size: 0.92rem;
+    border-collapse: collapse;
+  }
+
+  th,
+  td {
+    padding: 0.7rem 0.8rem;
+    border-bottom: 1px solid $lc-line;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  th {
+    background: $lc-paper-deep;
+    font-size: 0.68rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  img {
+    margin: 1.5rem 0;
+  }
+}
+
+.luxe-note {
+  margin: 2rem 0;
+  padding: 1.4rem 1.6rem;
+  background: $lc-paper-deep;
+  border-left: 3px solid $lc-accent;
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.luxe-checklist {
+  padding: 1.4rem 1.6rem;
+  background: #fff;
+  border: 1px solid $lc-line;
+}
+
+.post-disclosure {
+  margin-top: 2.8rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid $lc-line;
+  font-size: 0.78rem;
+  color: #8a8071;
+}
+
+.post-pagination {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2.4rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid $lc-line;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+// --- Forms ----------------------------------------------------------------
+
+.luxe-form {
+  label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $lc-ink-soft;
+  }
+
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 0.75rem 0.85rem;
+    margin-bottom: 1.2rem;
+    border: 1px solid $lc-line;
+    border-radius: 0;
+    background: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    color: $lc-ink;
+  }
+
+  input:focus,
+  textarea:focus {
+    outline: none;
+    border-color: $lc-accent;
+    box-shadow: 0 0 0 3px rgba(154, 119, 70, 0.14);
+  }
+
+  .btn {
+    display: inline-block;
+    padding: 0.8rem 1.6rem;
+    border: 1px solid $lc-ink;
+    background: $lc-ink;
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+
+    &:hover,
+    &:focus {
+      background: $lc-accent-dark;
+      border-color: $lc-accent-dark;
+      color: #fff;
+      text-decoration: none;
+    }
+  }
+}
+
+.alert {
+  padding: 1rem 1.2rem;
+  border: 1px solid $lc-line;
+  background: #fff;
+  border-left: 3px solid $lc-accent;
+}
+
+// --- Footer ---------------------------------------------------------------
+
+.site-footer {
+  border-top: 1px solid $lc-line;
+  padding: 2.8rem 0 2.2rem;
+  background: $lc-paper-deep;
+
+  .footer-brand {
+    margin-bottom: 1.4rem;
+  }
+
+  .footer-title {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: $lc-ink;
+    text-decoration: none;
+  }
+
+  .footer-tagline {
+    margin: 0.25rem 0 0;
+    font-family: "Fraunces", Georgia, serif;
+    font-style: italic;
+    color: $lc-ink-soft;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.4rem;
+    list-style: none;
+    margin: 0 0 1.4rem 1.2rem;
+    padding: 0;
+
+    a {
+      font-size: 0.66rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: $lc-ink-soft;
+
+      &:hover {
+        color: $lc-accent-dark;
+        text-decoration: none;
+      }
+    }
+  }
+
+  .footer-note,
+  .footer-copy {
+    margin: 0 0 0.4rem;
+    font-size: 0.8rem;
+    color: #7c7266;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .home-hero {
+    padding-top: 2rem;
+  }
+
+  .section-title {
+    font-size: 1.55rem;
+  }
+
+  .post-content {
+    font-size: 1rem;
+  }
+}

@@ -1,0 +1,23 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+// Brand variables, applied before Minima's own !default values.
+$base-font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+$base-font-size: 17px;
+$base-font-weight: 400;
+$base-line-height: 1.65;
+$spacing-unit: 32px;
+
+$text-color: #1d1a17;
+$background-color: #faf7f2;
+$brand-color: #9a7746;
+
+$grey-color: #7c7266;
+$grey-color-light: #e7ded2;
+$grey-color-dark: #2a251f;
+
+$content-width: 1040px;
+
+@import "minima";
+@import "luxe";
