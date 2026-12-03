@@ -81,11 +81,11 @@ If you receive something that is not quite right, say thank you and mean it. The
 
 <div class="luxe-checklist" markdown="1">
 
-- [ ] The gift reflects something specific about the recipient.
-- [ ] I have checked whether they already own it.
-- [ ] The size, scent or colour is confirmed, not guessed.
-- [ ] I know the return or exchange policy.
-- [ ] Presentation is simple and neat.
-- [ ] I have written a short note explaining the choice.
+- ✅ The gift reflects something specific about the recipient.
+- ✅ I have checked whether they already own it.
+- ✅ The size, scent or colour is confirmed, not guessed.
+- ✅ I know the return or exchange policy.
+- ✅ Presentation is simple and neat.
+- ✅ I have written a short note explaining the choice.
 
 </div>
