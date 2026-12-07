@@ -81,7 +81,7 @@ Fragrance is personal, so it is one of the riskier gifts. If you do not know the
 - ✅ I know whether I prefer EDT or EDP
 - ✅ I have checked the retailer’s return policy and that the product is genuine
 - ✅ I have tried a sample or small size before buying a large bottle
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

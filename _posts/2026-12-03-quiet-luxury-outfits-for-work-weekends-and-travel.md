@@ -68,7 +68,7 @@ Below are outfit formulas for four situations. They use ordinary building blocks
 - ✅ There is little or no visible branding
 - ✅ The pieces are clean, pressed and in good repair
 - ✅ I have chosen one good accessory
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

@@ -74,7 +74,7 @@ Capsule wardrobes only work if the pieces last. Wash less often and at lower tem
 - ✅ Every new piece works in at least three outfits
 - ✅ I have checked fabric, fit and cost per wear before buying
 - ✅ I have a plan for caring for and repairing what I own
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

@@ -67,7 +67,7 @@ If you have to prioritise, spend most on the pieces you wear most often and that
 - ✅ There is little or no visible branding
 - ✅ I know how to care for it and where to get it repaired
 - ✅ I can picture wearing it for years, not just this season
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

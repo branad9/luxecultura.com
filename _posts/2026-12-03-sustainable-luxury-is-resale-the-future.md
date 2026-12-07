@@ -78,7 +78,7 @@ For more on mindful choices, browse our [Culture section]({{ '/culture/' | relat
 - ✅ I have read the seller’s authentication process and return policy
 - ✅ I can name the certification or detail behind any “sustainable” claim
 - ✅ I have a plan to care for it and, later, pass it on
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

@@ -46,7 +46,7 @@ Good style includes thinking about what you buy and how long you keep it.
 - I have read the return policy
 - I can picture wearing it for years, not just this season
 
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## How this site works
 

@@ -81,7 +81,7 @@ For a milestone such as a big birthday, anniversary or graduation, think about l
 - ✅ I have read the return policy and can include a gift receipt
 - ✅ I have checked the delivery date
 - ✅ I have planned simple, tidy presentation
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 

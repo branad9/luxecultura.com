@@ -104,7 +104,7 @@ Even the best fabric can be ruined by poor care. Wash less often, use gentle pro
 - ✅ The seams, hems and buttons look well made
 - ✅ I know how I will wash and store the piece
 - ✅ The price makes sense for the fibre and construction
-{: style="list-style:none; padding-left:0; line-height:1.9;"}
+
 
 ## Final thoughts
 
