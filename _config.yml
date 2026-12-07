@@ -34,6 +34,7 @@ header_pages:
   - gifts/index.md
   - culture/index.md
   - about.md
+  - start-here.md
   - contact.md
 
 # Build settings
