@@ -762,6 +762,15 @@ button:focus-visible,
   border-color: $m-line;
 }
 
+.pagination__gap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 20px;
+  height: 38px;
+  color: $m-ink-soft;
+}
+
 .journal-archive-link {
   margin-top: 1.6rem;
   font-size: 0.88rem;
@@ -1072,6 +1081,10 @@ html[data-theme="dark"] {
 
   .pagination__disabled {
     color: #6f6255;
+  }
+
+  .pagination__gap {
+    color: $m-dark-soft;
   }
 
   .site-footer {
