@@ -10,32 +10,25 @@ Welcome to Luxe Cultura. This site is about refined everyday living: dressing wi
 
 You can read them in sequence or jump to the area that interests you most.
 
-## Stage 1: Find your style
+{% assign slugs = "style,lifestyle,gifts,culture" | split: "," %}
+{% assign names = "Style,Lifestyle,Gifts,Culture" | split: "," %}
 
-Start with the ideas that shape everything else.
+{% assign max_posts = 5 %}
+{% for slug in slugs %}
+{% assign topic_posts = site.categories[slug] %}
+{% if topic_posts.size > 0 %}
+### {{ names[forloop.index0] }}
 
-* [Quiet Luxury Style: What It Is and How to Wear It]({% post_url 2026-12-03-quiet-luxury-style-what-it-is-and-how-to-wear-it %}) introduces the principles of dressing with restraint, fabric and fit.
-* [How to Build a Capsule Wardrobe with Timeless Pieces]({% post_url 2026-12-03-how-to-build-a-capsule-wardrobe %}) shows how to turn those ideas into a wardrobe that works.
-
-## Stage 2: Dress well, day to day
-
-Put the ideas into practice with outfits and fabric knowledge.
-
-* [Quiet Luxury Outfits for Work, Weekends, Evenings and Travel]({% post_url 2026-12-03-quiet-luxury-outfits-for-work-weekends-and-travel %}) gives you eight easy outfit formulas.
-* [A Guide to Luxury Fabrics: Wool, Cashmere, Silk, Linen and Cotton]({% post_url 2026-12-03-luxury-fabrics-guide-wool-cashmere-silk-linen-cotton %}) helps you judge what you are buying.
-
-## Stage 3: Finishing touches and gifts
-
-Small things make a lot of difference, and thoughtful gifts matter.
-
-* [Luxury Fragrance Guide for Beginners: Notes, Strengths and How to Choose]({% post_url 2026-12-03-luxury-fragrance-guide-for-beginners %}) explains how to test and choose a scent.
-* [Luxury Gift Ideas by Budget: Thoughtful Choices at Every Level]({% post_url 2026-12-03-luxury-gift-ideas-by-budget %}) offers ideas at small, mid-range and special-occasion budgets.
-
-## Stage 4: Buy with care
-
-Good style includes thinking about what you buy and how long you keep it.
-
-* [Sustainable Luxury: Is Resale the Future?]({% post_url 2026-12-03-sustainable-luxury-is-resale-the-future %}) takes a balanced look at resale, greenwashing and more mindful buying.
+<ul>
+{% for post in topic_posts limit: max_posts %}
+<li><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>: {{ post.description | escape }}</li>
+{% endfor %}
+</ul>
+{% if topic_posts.size > max_posts %}
+<p><em>{{ topic_posts.size | minus: max_posts }} more in this topic. <a href="{{ '/blog/' | relative_url }}">Browse all posts</a>.</em></p>
+{% endif %}
+{% endif %}
+{% endfor %}
 
 ## A short checklist before you buy
 
