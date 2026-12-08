@@ -72,12 +72,12 @@ For more on mindful choices, browse our [Culture section]({{ '/culture/' | relat
 
 ## Quick checklist
 
-- ✅ I have asked whether I need this, or whether I already own something similar
-- ✅ I have looked at pre-owned options before buying new
-- ✅ I have checked the quality, materials and repairability
-- ✅ I have read the seller’s authentication process and return policy
-- ✅ I can name the certification or detail behind any “sustainable” claim
-- ✅ I have a plan to care for it and, later, pass it on
+-  I have asked whether I need this, or whether I already own something similar
+-  I have looked at pre-owned options before buying new
+-  I have checked the quality, materials and repairability
+-  I have read the seller’s authentication process and return policy
+-  I can name the certification or detail behind any “sustainable” claim
+-  I have a plan to care for it and, later, pass it on
 
 
 ## Final thoughts

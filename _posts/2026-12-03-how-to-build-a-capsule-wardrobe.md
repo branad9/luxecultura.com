@@ -68,12 +68,12 @@ Capsule wardrobes only work if the pieces last. Wash less often and at lower tem
 
 ## A capsule wardrobe checklist
 
-- ✅ I have listed what I actually do in a typical week
-- ✅ I have sorted my clothes into often, rarely and never worn
-- ✅ I have chosen a palette of two or three neutrals and a couple of accents
-- ✅ Every new piece works in at least three outfits
-- ✅ I have checked fabric, fit and cost per wear before buying
-- ✅ I have a plan for caring for and repairing what I own
+-  I have listed what I actually do in a typical week
+-  I have sorted my clothes into often, rarely and never worn
+-  I have chosen a palette of two or three neutrals and a couple of accents
+-  Every new piece works in at least three outfits
+-  I have checked fabric, fit and cost per wear before buying
+-  I have a plan for caring for and repairing what I own
 
 
 ## Final thoughts

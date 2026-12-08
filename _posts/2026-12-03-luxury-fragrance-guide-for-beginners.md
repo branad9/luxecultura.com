@@ -76,11 +76,11 @@ Fragrance is personal, so it is one of the riskier gifts. If you do not know the
 
 ## A fragrance checklist
 
-- ✅ I have tested the scent on my skin, not only on paper
-- ✅ I waited at least 20 to 30 minutes to see how it develops
-- ✅ I know whether I prefer EDT or EDP
-- ✅ I have checked the retailer’s return policy and that the product is genuine
-- ✅ I have tried a sample or small size before buying a large bottle
+-  I have tested the scent on my skin, not only on paper
+-  I waited at least 20 to 30 minutes to see how it develops
+-  I know whether I prefer EDT or EDP
+-  I have checked the retailer’s return policy and that the product is genuine
+-  I have tried a sample or small size before buying a large bottle
 
 
 ## Final thoughts

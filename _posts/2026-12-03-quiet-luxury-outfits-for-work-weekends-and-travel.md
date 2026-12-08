@@ -62,12 +62,12 @@ Below are outfit formulas for four situations. They use ordinary building blocks
 
 ## An outfit checklist
 
-- ✅ The palette is limited to two or three neutrals
-- ✅ The fit works at the shoulders, sleeves and hem
-- ✅ I have varied the textures, not just the colours
-- ✅ There is little or no visible branding
-- ✅ The pieces are clean, pressed and in good repair
-- ✅ I have chosen one good accessory
+-  The palette is limited to two or three neutrals
+-  The fit works at the shoulders, sleeves and hem
+-  I have varied the textures, not just the colours
+-  There is little or no visible branding
+-  The pieces are clean, pressed and in good repair
+-  I have chosen one good accessory
 
 
 ## Final thoughts
