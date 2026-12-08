@@ -1,0 +1,51 @@
+---
+layout: page
+title: Sitemap
+description: "Every page and essay on Luxe Cultura in one index."
+permalink: /sitemap/
+---
+
+<p class="luxe-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the Journal. Search engines can use the <a href="{{ '/sitemap.xml' | relative_url }}">XML sitemap</a> instead.</p>
+
+<section class="luxe-sitemap-section">
+  <h2>Start here</h2>
+  <ul class="luxe-sitemap-list">
+    <li><a href="{{ '/' | relative_url }}">Home</a></li>
+    <li><a href="{{ '/start-here/' | relative_url }}">Start Here</a></li>
+    <li><a href="{{ '/style/' | relative_url }}">Style</a></li>
+    <li><a href="{{ '/gifts/' | relative_url }}">Gifts</a></li>
+    <li><a href="{{ '/culture/' | relative_url }}">Culture</a></li>
+  </ul>
+</section>
+
+<section class="luxe-sitemap-section">
+  <h2>Journal</h2>
+  <ul class="luxe-sitemap-list">
+    <li><a href="{{ '/blog/' | relative_url }}">Journal — latest essays</a></li>
+    {% for post in site.posts %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+    {% endfor %}
+    <li><a href="{{ '/archive/' | relative_url }}">Full archive by year</a></li>
+    <li><a href="{{ '/tags/' | relative_url }}">Browse by topic</a></li>
+  </ul>
+</section>
+
+<section class="luxe-sitemap-section">
+  <h2>The Site</h2>
+  <ul class="luxe-sitemap-list">
+    <li><a href="{{ '/about/' | relative_url }}">About Luxe Cultura</a></li>
+    <li><a href="{{ '/contact/' | relative_url }}">Contact</a></li>
+    <li><a href="{{ '/search/' | relative_url }}">Search</a></li>
+    <li><a href="{{ '/feed.xml' | relative_url }}">RSS feed</a></li>
+    <li><a href="{{ '/llms.txt' | relative_url }}">llms.txt</a></li>
+  </ul>
+</section>
+
+<section class="luxe-sitemap-section">
+  <h2>Legal</h2>
+  <ul class="luxe-sitemap-list">
+    <li><a href="{{ '/disclosure/' | relative_url }}">Affiliate Disclosure</a></li>
+    <li><a href="{{ '/privacy/' | relative_url }}">Privacy Policy</a></li>
+    <li><a href="{{ '/terms/' | relative_url }}">Terms of Use</a></li>
+  </ul>
+</section>

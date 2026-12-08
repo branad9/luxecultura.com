@@ -2,13 +2,13 @@
 // Luxe Cultura — editorial layer on top of Minima
 // ---------------------------------------------------------------------------
 
-$lc-ink: #1d1a17;
-$lc-ink-soft: #5f574d;
-$lc-paper: #faf7f2;
-$lc-paper-deep: #f1ebe1;
-$lc-accent: #9a7746;
-$lc-accent-dark: #7c5d33;
-$lc-line: #e2d8ca;
+$lc-ink: #1c1713;
+$lc-ink-soft: #52483d;
+$lc-paper: #f8f3ea;
+$lc-paper-deep: #efe5d5;
+$lc-accent: #a9814a;
+$lc-accent-dark: #866231;
+$lc-line: #e0d2bd;
 
 body {
   color: $lc-ink;
@@ -1166,6 +1166,11 @@ html[data-theme="dark"] {
   .contact-form small,
   .post-disclosure {
     color: #a59685;
+  }
+
+  .contact-form label,
+  .luxe-form label {
+    color: #cbbca7;
   }
 
   .form-status {

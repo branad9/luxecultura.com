@@ -17,7 +17,7 @@ You can read them in sequence or jump to the area that interests you most.
 {% for slug in slugs %}
 {% assign topic_posts = site.categories[slug] %}
 {% if topic_posts.size > 0 %}
-### {{ names[forloop.index0] }}
+## {{ names[forloop.index0] }}
 
 <ul>
 {% for post in topic_posts limit: max_posts %}
@@ -32,12 +32,17 @@ You can read them in sequence or jump to the area that interests you most.
 
 ## A short checklist before you buy
 
-- I have asked whether I need it or already own something similar
-- I have checked the fabric, fit and construction
-- It works with at least three things I already own
-- I know how to care for it and where to get it repaired
-- I have read the return policy
-- I can picture wearing it for years, not just this season
+<div class="luxe-checklist" markdown="1">
+<span class="luxe-checklist__stamp" aria-hidden="true"><strong>06</strong>checks</span>
+
+- I have asked whether I need it or already own something similar.
+- I have checked the fabric, fit and construction.
+- It works with at least three things I already own.
+- I know how to care for it and where to get it repaired.
+- I have read the return policy.
+- I can picture wearing it for years, not just this season.
+
+</div>
 
 
 

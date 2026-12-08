@@ -1,0 +1,1281 @@
+// ---------------------------------------------------------------------------
+// Maison — the Luxe Cultura house layer
+// An ivory-and-espresso gallery look: brass hairlines, bordeaux accents,
+// Fraunces display type and framed "plates" instead of full-bleed banners.
+// This layer sits on top of the editorial base in _luxe.scss.
+// ---------------------------------------------------------------------------
+
+$m-ink: #1c1713;
+$m-ink-soft: #52483d;
+$m-paper: #f8f3ea;
+$m-paper-deep: #efe5d5;
+$m-plate: #fffdf8;
+$m-brass: #a9814a;
+$m-brass-deep: #866231;
+$m-brass-ink: #6f4f26;
+$m-bordeaux: #6d2231;
+$m-line: #e0d2bd;
+$m-line-strong: #cbb693;
+
+$m-dark-bg: #12100e;
+$m-dark-panel: #1a1613;
+$m-dark-text: #f1e9dc;
+$m-dark-soft: #b8a892;
+$m-dark-line: #342c24;
+$m-dark-brass: #d6b681;
+
+// Shared palette lives at the top of _luxe.scss; this layer only adds rules.
+
+// --- Page shell -----------------------------------------------------------
+
+.page-content {
+  padding-top: 2rem;
+}
+
+.page-body {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+// Inline links inside paragraphs carry an underline so they are not
+// distinguishable by colour alone (WCAG 1.4.1).
+.post-content p a,
+.post-content li a,
+.page-body p a,
+.post-disclosure a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  text-decoration-thickness: 1px;
+}
+
+// Keep the minima header on one line; its 63px line-height otherwise wraps
+// the site title and doubles the bar height.
+.site-title,
+.site-title:visited {
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.site-nav {
+  line-height: 1.3;
+}
+
+.site-nav .page-link.is-active {
+  color: $m-bordeaux;
+  box-shadow: inset 0 -2px 0 $m-brass;
+}
+
+// Small supporting text needs a darker grey on the ivory paper.
+.post-meta,
+.post-disclosure,
+.search-status,
+.contact-form small,
+.luxe-post-list .post-meta {
+  color: #6b5f51;
+}
+
+@media screen and (min-width: 601px) {
+  .site-nav .trigger {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+
+  .site-nav .page-link:not(:last-child) {
+    margin-right: 0;
+  }
+
+  .site-title,
+  .theme-toggle,
+  .luxe-nav-search {
+    flex: 0 0 auto;
+  }
+}
+
+// Form controls are content-box under minima; make them fit their column.
+.contact-form input,
+.contact-form textarea,
+.search-page-form input,
+.luxe-nav-search input {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+@media screen and (max-width: 600px) {
+  .site-title,
+  .site-title:visited {
+    font-size: 1.55rem;
+  }
+
+  // Minima hides the menu checkbox; keep it focusable so the menu can be
+  // opened from the keyboard, and mirror focus onto the visible icon.
+  .site-nav .nav-trigger {
+    display: block;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 34px;
+    height: 34px;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+  }
+
+  .site-nav .nav-trigger:focus-visible + label .menu-icon {
+    outline: 2px solid $m-brass-deep;
+    outline-offset: 3px;
+  }
+}
+
+// --- Focus visibility ------------------------------------------------------
+
+a:focus-visible,
+button:focus-visible,
+.theme-toggle:focus-visible,
+.page-link:focus-visible {
+  outline: 2px solid $m-brass-deep;
+  outline-offset: 3px;
+}
+
+// --- Page hero plate -------------------------------------------------------
+
+.luxe-hero {
+  margin: 1.4rem 0 2.8rem;
+}
+
+.luxe-hero__frame {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.4rem;
+  align-items: end;
+  padding: 3.2rem 3.2rem 3rem;
+  background:
+    radial-gradient(120% 150% at 100% 0%, rgba(169, 129, 74, 0.14), transparent 58%),
+    $m-paper-deep;
+  border: 1px solid $m-line-strong;
+  border-top: 3px solid $m-ink;
+}
+
+.luxe-hero__frame::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(134, 98, 49, 0.32);
+  pointer-events: none;
+}
+
+.luxe-hero__copy {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.luxe-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.15rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: $m-bordeaux;
+}
+
+.luxe-eyebrow__rule {
+  display: block;
+  width: 34px;
+  height: 1px;
+  background: $m-brass;
+}
+
+.luxe-hero__title {
+  margin: 0 0 0.35em;
+  padding-bottom: 0.12em;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(2.5rem, 5.6vw, 4.6rem);
+  font-weight: 500;
+  line-height: 0.98;
+  letter-spacing: -0.025em;
+  color: $m-ink;
+  overflow: visible;
+}
+
+.luxe-hero__lede {
+  max-width: 620px;
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: clamp(1.02rem, 1.7vw, 1.22rem);
+  font-style: italic;
+  line-height: 1.55;
+  color: $m-ink-soft;
+}
+
+.luxe-hero__meta {
+  margin: 1.3rem 0 0;
+  font-family: "Inter", sans-serif;
+  font-size: 0.63rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $m-brass-deep;
+}
+
+// The round seal that signs every plate.
+.luxe-hero__seal {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18rem;
+  width: 132px;
+  height: 132px;
+  border: 1px solid $m-brass;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 5px $m-paper-deep, inset 0 0 0 6px rgba(134, 98, 49, 0.4);
+  text-align: center;
+  color: $m-brass-deep;
+}
+
+.luxe-hero__monogram {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.65rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: $m-ink;
+}
+
+.luxe-hero__seal-line {
+  display: block;
+  width: 30px;
+  height: 1px;
+  margin: 0.2rem 0;
+  background: $m-brass;
+}
+
+.luxe-hero__seal-caption {
+  font-family: "Inter", sans-serif;
+  font-size: 0.44rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.luxe-hero__seal-sub {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.6rem;
+  font-style: italic;
+  letter-spacing: 0.01em;
+  color: $m-ink-soft;
+}
+
+// Journal plates invert: espresso panel, ivory type.
+.luxe-hero--post .luxe-hero__frame {
+  background:
+    radial-gradient(120% 150% at 100% 0%, rgba(169, 129, 74, 0.22), transparent 60%),
+    $m-ink;
+  border-color: rgba(203, 182, 147, 0.36);
+  border-top-color: $m-brass;
+}
+
+.luxe-hero--post .luxe-hero__frame::before {
+  border-color: rgba(214, 182, 129, 0.28);
+}
+
+.luxe-hero--post .luxe-eyebrow {
+  color: $m-dark-brass;
+}
+
+.luxe-hero--post .luxe-hero__title {
+  color: #f7f0e4;
+}
+
+.luxe-hero--post .luxe-hero__lede {
+  color: #cbbca7;
+}
+
+.luxe-hero--post .luxe-hero__meta {
+  color: #b79a6b;
+}
+
+.luxe-hero--post .luxe-hero__seal {
+  box-shadow: inset 0 0 0 5px $m-ink, inset 0 0 0 6px rgba(214, 182, 129, 0.4);
+}
+
+.luxe-hero--post .luxe-hero__monogram {
+  color: #f7f0e4;
+}
+
+.luxe-hero--post .luxe-hero__seal-sub {
+  color: #cbbca7;
+}
+
+// --- Home hero plate -------------------------------------------------------
+
+.home-hero {
+  position: relative;
+  margin: 1.4rem 0 2.6rem;
+  padding: 3.4rem 3.2rem 3rem;
+  background:
+    radial-gradient(120% 150% at 100% 0%, rgba(169, 129, 74, 0.16), transparent 58%),
+    $m-paper-deep;
+  border: 1px solid $m-line-strong;
+  border-top: 3px solid $m-ink;
+}
+
+.home-hero::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(134, 98, 49, 0.32);
+  pointer-events: none;
+}
+
+.home-hero__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 2.6rem;
+  align-items: end;
+}
+
+.home-hero .eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1.15rem;
+  font-size: 0.62rem;
+  letter-spacing: 0.24em;
+  color: $m-bordeaux;
+}
+
+.home-hero h1 {
+  margin: 0 0 0.4em;
+  padding-bottom: 0.12em;
+  max-width: 820px;
+  font-size: clamp(2.8rem, 6.4vw, 5.2rem);
+  line-height: 0.96;
+  letter-spacing: -0.03em;
+}
+
+.home-hero .lede {
+  max-width: 640px;
+  font-size: clamp(1.05rem, 1.8vw, 1.28rem);
+  line-height: 1.55;
+  color: $m-ink-soft;
+}
+
+.home-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.4rem;
+  margin-top: 1.6rem;
+  padding-top: 1.1rem;
+  border-top: 1px solid rgba(134, 98, 49, 0.3);
+  font-family: "Inter", sans-serif;
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $m-brass-deep;
+}
+
+.home-hero__seal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.18rem;
+  width: 148px;
+  height: 148px;
+  border: 1px solid $m-brass;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 6px $m-paper-deep, inset 0 0 0 7px rgba(134, 98, 49, 0.4);
+  text-align: center;
+  color: $m-brass-deep;
+}
+
+.home-hero__monogram {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  line-height: 1;
+  color: $m-ink;
+}
+
+.home-hero__line {
+  display: block;
+  width: 34px;
+  height: 1px;
+  margin: 0.22rem 0;
+  background: $m-brass;
+}
+
+.home-hero__caption {
+  font-family: "Inter", sans-serif;
+  font-size: 0.46rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.home-hero__sub {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.64rem;
+  font-style: italic;
+  color: $m-ink-soft;
+}
+
+// --- Section titles --------------------------------------------------------
+
+.section-title {
+  margin: 3.2rem 0 1.4rem;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid $m-line-strong;
+  font-size: 1.85rem;
+
+  span {
+    font-size: 0.6rem;
+    letter-spacing: 0.22em;
+    color: $m-bordeaux;
+  }
+}
+
+// --- The house checklist ---------------------------------------------------
+
+.luxe-checklist {
+  position: relative;
+  margin: 2.2rem 0 2.6rem;
+  padding: 2.7rem 2rem 1.6rem;
+  background: $m-plate;
+  border: 1px solid $m-line-strong;
+}
+
+.luxe-checklist::after {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(134, 98, 49, 0.28);
+  pointer-events: none;
+}
+
+.luxe-checklist__stamp {
+  position: absolute;
+  top: -22px;
+  left: 1.6rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.62rem 0.9rem;
+  background: $m-ink;
+  border: 1px solid $m-brass;
+  font-family: "Inter", sans-serif;
+  font-size: 0.54rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: $m-paper;
+
+  strong {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    letter-spacing: 0;
+    color: $m-dark-brass;
+  }
+}
+
+// kramdown wraps the inline stamp in its own paragraph.
+.luxe-checklist > p {
+  margin: 0;
+}
+
+.luxe-checklist ul {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: luxe-check;
+}
+
+.luxe-checklist li {
+  position: relative;
+  padding: 0.72rem 0 0.72rem 2.4rem;
+  border-bottom: 1px solid rgba(203, 182, 147, 0.5);
+  font-size: 0.97rem;
+  line-height: 1.55;
+  color: $m-ink;
+}
+
+.luxe-checklist li:last-child {
+  border-bottom: 0;
+}
+
+.luxe-checklist li::before {
+  counter-increment: luxe-check;
+  content: counter(luxe-check, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.78rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.82rem;
+  font-style: italic;
+  color: $m-brass-deep;
+}
+
+// --- Discovery pages: archive, sitemap, topics -----------------------------
+
+.luxe-intro {
+  max-width: 720px;
+  margin-bottom: 1.6rem;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.08rem;
+  font-style: italic;
+  color: $m-ink-soft;
+}
+
+.luxe-archive-year {
+  margin-top: 2.4rem;
+}
+
+.luxe-archive-year__title {
+  margin: 0 0 0.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid $m-brass;
+  font-size: 1.55rem;
+}
+
+.luxe-archive-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.luxe-archive-list li {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  column-gap: 1.1rem;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid $m-line;
+}
+
+.luxe-archive-list__date {
+  padding-top: 0.2rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $m-brass-deep;
+}
+
+.luxe-archive-list a {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.12rem;
+  line-height: 1.3;
+  color: $m-ink;
+  text-decoration: none;
+}
+
+.luxe-archive-list a:hover,
+.luxe-archive-list a:focus {
+  color: $m-brass-deep;
+}
+
+.luxe-archive-list__sub {
+  grid-column: 2;
+  margin-top: 0.2rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: $m-ink-soft;
+}
+
+.luxe-archive-footer {
+  margin-top: 2.4rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid $m-line;
+  font-size: 0.88rem;
+  color: $m-ink-soft;
+}
+
+.luxe-sitemap-section {
+  margin-top: 2.2rem;
+}
+
+.luxe-sitemap-section h2 {
+  margin: 0 0 0.6rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid $m-brass;
+  font-size: 1.35rem;
+}
+
+.luxe-sitemap-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  columns: 2;
+  column-gap: 2.4rem;
+}
+
+.luxe-sitemap-list li {
+  break-inside: avoid;
+  padding: 0.42rem 0;
+  font-size: 0.95rem;
+}
+
+.luxe-sitemap-list a {
+  color: $m-ink;
+  text-decoration: none;
+}
+
+.luxe-sitemap-list a:hover,
+.luxe-sitemap-list a:focus {
+  color: $m-brass-deep;
+}
+
+.luxe-tag-group {
+  margin-top: 2.2rem;
+}
+
+.luxe-tag-group__title {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  margin: 0 0 0.4rem;
+  padding-bottom: 0.45rem;
+  border-bottom: 2px solid $m-brass;
+  font-size: 1.45rem;
+}
+
+.luxe-tag-group__title span {
+  font-family: "Inter", sans-serif;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: $m-ink-soft;
+}
+
+.luxe-tag-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.luxe-tag-list li {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  column-gap: 1.1rem;
+  align-items: baseline;
+  padding: 0.68rem 0;
+  border-bottom: 1px solid $m-line;
+}
+
+.luxe-tag-list__date {
+  font-family: "Inter", sans-serif;
+  font-size: 0.58rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $m-brass-deep;
+}
+
+.luxe-tag-list a {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.06rem;
+  line-height: 1.3;
+  color: $m-ink;
+  text-decoration: none;
+}
+
+.luxe-tag-list a:hover,
+.luxe-tag-list a:focus {
+  color: $m-brass-deep;
+}
+
+// --- Pagination ------------------------------------------------------------
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 2.6rem 0 0.4rem;
+  padding-top: 1.6rem;
+  border-top: 1px solid $m-line-strong;
+}
+
+.pagination__page,
+.pagination__prev,
+.pagination__next {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.75rem;
+  border: 1px solid $m-line-strong;
+  font-family: "Inter", sans-serif;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: $m-ink;
+  text-decoration: none;
+}
+
+.pagination__page:hover,
+.pagination__page:focus,
+.pagination__prev:hover,
+.pagination__prev:focus,
+.pagination__next:hover,
+.pagination__next:focus {
+  border-color: $m-brass;
+  color: $m-brass-deep;
+}
+
+.pagination__prev,
+.pagination__next {
+  padding: 0 1rem;
+}
+
+.pagination__next {
+  margin-left: auto;
+}
+
+.pagination__page.is-current {
+  background: $m-ink;
+  border-color: $m-ink;
+  color: $m-paper;
+}
+
+.pagination__disabled {
+  color: #b3a795;
+  border-color: $m-line;
+}
+
+.journal-archive-link {
+  margin-top: 1.6rem;
+  font-size: 0.88rem;
+  color: $m-ink-soft;
+}
+
+// --- Footer ----------------------------------------------------------------
+
+.site-footer {
+  padding: 3rem 0 1.6rem;
+  background: $m-paper-deep;
+  border-top: 3px solid $m-ink;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr 1fr;
+  gap: 2.4rem;
+}
+
+.site-footer .footer-brand {
+  margin: 0;
+}
+
+.site-footer .footer-title {
+  font-size: 1.55rem;
+}
+
+.site-footer .footer-tagline {
+  margin: 0.3rem 0 0.8rem;
+  font-size: 1.02rem;
+}
+
+.site-footer .footer-note {
+  max-width: 36ch;
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.6;
+  color: $m-ink-soft;
+}
+
+.footer-heading {
+  margin: 0 0 0.7rem;
+  font-family: "Inter", sans-serif;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: $m-brass-ink;
+}
+
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-col li {
+  margin-bottom: 0.42rem;
+}
+
+.footer-col a {
+  font-size: 0.86rem;
+  color: $m-ink-soft;
+  text-decoration: none;
+}
+
+.footer-col a:hover,
+.footer-col a:focus {
+  color: $m-brass-ink;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  margin-top: 2.4rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid $m-line-strong;
+}
+
+.site-footer .footer-copy {
+  margin: 0;
+  font-size: 0.74rem;
+  color: $m-ink-soft;
+}
+
+.footer-top-link {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: $m-brass-ink;
+  text-decoration: none;
+}
+
+.site-footer .footer-note a {
+  color: $m-brass-ink;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+// --- Dark mode -------------------------------------------------------------
+
+html[data-theme="dark"] {
+  body {
+    background-color: $m-dark-bg;
+    color: $m-dark-text;
+  }
+
+  .site-header {
+    background: rgba(18, 16, 14, 0.96);
+    border-top-color: $m-brass;
+    border-bottom-color: $m-dark-line;
+  }
+
+  .site-title,
+  .site-title:visited {
+    color: $m-dark-text;
+  }
+
+  .site-nav .page-link {
+    color: #cbbca7;
+  }
+
+  .luxe-nav-search {
+    background: $m-dark-panel;
+    border-color: $m-dark-line;
+
+    input {
+      color: $m-dark-text;
+    }
+
+    button {
+      color: $m-dark-brass;
+    }
+  }
+
+  .theme-toggle {
+    border-color: $m-dark-line;
+    color: $m-dark-text;
+  }
+
+  .luxe-hero__frame {
+    background:
+      radial-gradient(120% 150% at 100% 0%, rgba(169, 129, 74, 0.2), transparent 58%),
+      $m-dark-panel;
+    border-color: $m-dark-line;
+    border-top-color: $m-brass;
+  }
+
+  .luxe-hero__frame::before {
+    border-color: rgba(214, 182, 129, 0.26);
+  }
+
+  .luxe-hero__title {
+    color: $m-dark-text;
+  }
+
+  .luxe-eyebrow {
+    color: $m-dark-brass;
+  }
+
+  .luxe-hero__lede,
+  .luxe-hero__seal-sub {
+    color: $m-dark-soft;
+  }
+
+  .luxe-hero__monogram {
+    color: $m-dark-text;
+  }
+
+  .luxe-hero__meta {
+    color: $m-dark-brass;
+  }
+
+  .luxe-hero__seal {
+    box-shadow: inset 0 0 0 5px $m-dark-panel, inset 0 0 0 6px rgba(214, 182, 129, 0.4);
+  }
+
+  .home-hero {
+    background:
+      radial-gradient(120% 150% at 100% 0%, rgba(169, 129, 74, 0.2), transparent 58%),
+      $m-dark-panel;
+    border-color: $m-dark-line;
+    border-top-color: $m-brass;
+  }
+
+  .home-hero::before {
+    border-color: rgba(214, 182, 129, 0.26);
+  }
+
+  .home-hero .eyebrow,
+  .luxe-standard .eyebrow,
+  .luxe-standard__list span,
+  .search-result-kind,
+  .section-title span {
+    color: $m-dark-brass;
+  }
+
+  .home-hero .lede,
+  .home-hero__sub {
+    color: $m-dark-soft;
+  }
+
+  .home-hero__seal {
+    box-shadow: inset 0 0 0 6px $m-dark-panel, inset 0 0 0 7px rgba(214, 182, 129, 0.4);
+  }
+
+  .home-hero__monogram {
+    color: $m-dark-text;
+  }
+
+  .home-hero__meta {
+    border-top-color: rgba(214, 182, 129, 0.3);
+    color: $m-dark-brass;
+  }
+
+  .luxe-checklist {
+    background: $m-dark-panel;
+    border-color: $m-dark-line;
+  }
+
+  .luxe-checklist::after {
+    border-color: rgba(214, 182, 129, 0.24);
+  }
+
+  .luxe-checklist li {
+    border-bottom-color: rgba(214, 182, 129, 0.24);
+    color: $m-dark-text;
+  }
+
+  .luxe-checklist li::before {
+    color: $m-dark-brass;
+  }
+
+  .luxe-checklist__stamp {
+    background: #0c0a09;
+    color: $m-dark-text;
+  }
+
+  .luxe-intro,
+  .luxe-archive-footer,
+  .journal-archive-link,
+  .site-footer .footer-note,
+  .site-footer .footer-copy {
+    color: $m-dark-soft;
+  }
+
+  .luxe-archive-year__title,
+  .luxe-sitemap-section h2,
+  .luxe-tag-group__title {
+    border-bottom-color: $m-dark-brass;
+    color: $m-dark-text;
+  }
+
+  .luxe-archive-list li,
+  .luxe-tag-list li {
+    border-bottom-color: $m-dark-line;
+  }
+
+  .luxe-archive-list a,
+  .luxe-sitemap-list a,
+  .luxe-tag-list a {
+    color: $m-dark-text;
+  }
+
+  .luxe-archive-list a:hover,
+  .luxe-archive-list a:focus,
+  .luxe-sitemap-list a:hover,
+  .luxe-sitemap-list a:focus,
+  .luxe-tag-list a:hover,
+  .luxe-tag-list a:focus {
+    color: $m-dark-brass;
+  }
+
+  .luxe-archive-list__sub,
+  .luxe-archive-list__date,
+  .luxe-tag-list__date,
+  .luxe-tag-group__title span {
+    color: $m-dark-soft;
+  }
+
+  .luxe-archive-list__date,
+  .luxe-tag-list__date {
+    color: $m-dark-brass;
+  }
+
+  .pagination {
+    border-top-color: $m-dark-line;
+  }
+
+  .pagination__page,
+  .pagination__prev,
+  .pagination__next {
+    border-color: $m-dark-line;
+    color: $m-dark-text;
+  }
+
+  .pagination__page.is-current {
+    background: $m-dark-brass;
+    border-color: $m-dark-brass;
+    color: #1b140d;
+  }
+
+  .pagination__disabled {
+    color: #6f6255;
+  }
+
+  .site-footer {
+    background: #0c0a09;
+    border-top-color: $m-dark-brass;
+  }
+
+  .site-footer .footer-title,
+  .footer-top-link {
+    color: $m-dark-text;
+  }
+
+  .footer-heading {
+    color: $m-dark-brass;
+  }
+
+  .footer-col a {
+    color: $m-dark-soft;
+  }
+
+  .site-footer .footer-note a {
+    color: $m-dark-brass;
+  }
+
+  .footer-col a:hover,
+  .footer-col a:focus,
+  .footer-top-link:hover,
+  .footer-top-link:focus {
+    color: $m-dark-brass;
+  }
+
+  .footer-bottom {
+    border-top-color: $m-dark-line;
+  }
+
+  // Existing editorial dark rules use different greys; keep them in family.
+  .post .post-header,
+  .post-disclosure,
+  .post-pagination,
+  .search-result {
+    border-color: $m-dark-line;
+  }
+
+  .page-body .post-content,
+  .post-content {
+    color: #e7ddce;
+  }
+
+  .post-content th {
+    background: $m-dark-panel;
+  }
+
+  .post-content th,
+  .post-content td {
+    border-color: $m-dark-line;
+  }
+
+  .search-page-form input,
+  .contact-form input[type="text"],
+  .contact-form input[type="email"],
+  .contact-form input[type="tel"],
+  .contact-form textarea {
+    background: $m-dark-panel;
+    border-color: $m-dark-line;
+    color: $m-dark-text;
+  }
+
+  .search-page-form button,
+  .contact-form button[type="submit"] {
+    background: $m-dark-brass;
+    border-color: $m-dark-brass;
+    color: #1b140d;
+  }
+
+  .site-nav .page-link.is-active {
+    color: $m-dark-brass;
+    box-shadow: inset 0 -2px 0 $m-dark-brass;
+  }
+
+  .site-nav .trigger {
+    border-top-color: $m-dark-line;
+  }
+
+  .menu-icon > svg path {
+    fill: $m-dark-text;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  html[data-theme="dark"] .site-nav {
+    background-color: $m-dark-bg;
+    border-color: $m-dark-line;
+  }
+}
+
+// --- Responsive ------------------------------------------------------------
+
+@media screen and (max-width: 900px) {
+  .luxe-hero__frame {
+    padding: 2.6rem 2.4rem 2.4rem;
+    gap: 1.6rem;
+  }
+
+  .luxe-hero__seal {
+    width: 108px;
+    height: 108px;
+  }
+
+  .luxe-hero__monogram {
+    font-size: 1.4rem;
+  }
+
+  .home-hero__seal {
+    width: 120px;
+    height: 120px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media screen and (max-width: 640px) {
+  .luxe-hero {
+    margin: 1rem 0 2.2rem;
+  }
+
+  .luxe-hero__frame,
+  .home-hero {
+    padding: 2.1rem 1.5rem 1.9rem;
+  }
+
+  .luxe-hero__frame {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+    align-items: start;
+  }
+
+  .luxe-hero__seal {
+    order: -1;
+    width: 84px;
+    height: 84px;
+    align-self: flex-start;
+  }
+
+  .luxe-hero__monogram {
+    font-size: 1.2rem;
+  }
+
+  .luxe-hero__seal-caption,
+  .luxe-hero__seal-sub {
+    display: none;
+  }
+
+  .home-hero__grid {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+
+  .home-hero__seal {
+    order: -1;
+    align-self: flex-start;
+    width: 92px;
+    height: 92px;
+  }
+
+  .home-hero__caption,
+  .home-hero__sub {
+    display: none;
+  }
+
+  .home-hero__monogram {
+    font-size: 1.35rem;
+  }
+
+  .luxe-checklist {
+    padding: 2.4rem 1.25rem 1.2rem;
+  }
+
+  .luxe-checklist__stamp {
+    left: 1rem;
+  }
+
+  .luxe-archive-list li,
+  .luxe-tag-list li {
+    grid-template-columns: 1fr;
+    row-gap: 0.15rem;
+  }
+
+  .luxe-archive-list__sub {
+    grid-column: 1;
+  }
+
+  .luxe-sitemap-list {
+    columns: 1;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 1.8rem;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

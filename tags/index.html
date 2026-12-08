@@ -1,0 +1,25 @@
+---
+layout: page
+title: Topics
+description: "Every Luxe Cultura essay, grouped by the topics it covers."
+permalink: /tags/
+---
+
+<p class="luxe-intro">Every essay on the site, grouped by the topics it covers. If you are not sure where to start, the <a href="{{ '/start-here/' | relative_url }}">Start Here path</a> puts the guides in a sensible order.</p>
+
+{% assign sorted_tags = site.tags | sort %}
+{% for tag in sorted_tags %}
+<section class="luxe-tag-group" id="{{ tag[0] | slugify }}">
+  <h2 class="luxe-tag-group__title">{{ tag[0] }} <span>{{ tag[1].size }}</span></h2>
+  <ul class="luxe-tag-list">
+    {% for post in tag[1] %}
+    <li>
+      <span class="luxe-tag-list__date">{{ post.date | date: "%b %-d, %Y" }}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}
+
+<p class="luxe-archive-footer">Prefer a single chronological list? Use the <a href="{{ '/archive/' | relative_url }}">archive</a> or the <a href="{{ '/sitemap/' | relative_url }}">HTML sitemap</a>.</p>

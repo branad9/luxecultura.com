@@ -2,19 +2,29 @@
 layout: default
 ---
 
-<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+<header class="luxe-hero luxe-hero--post">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>Journal</span>
+      <h1 class="luxe-hero__title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
+      {% if page.description %}
+      <p class="luxe-hero__lede">{{ page.description }}</p>
+      {% endif %}
+      <p class="luxe-hero__meta">
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: site.minima.date_format | default: "%B %-d, %Y" }}</time>
+        {%- if page.author %} &middot; <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>{% endif %}
+      </p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.short_title | default: site.title }}</span>
+      <span class="luxe-hero__seal-sub">The journal</span>
+    </div>
+  </div>
+</header>
 
-  <header class="post-header">
-    <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {{ page.date | date: site.minima.date_format | default: "%B %-d, %Y" }}
-      </time>
-      {%- if page.author -%}
-        &middot; <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}
-    </p>
-  </header>
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}

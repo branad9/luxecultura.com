@@ -29,13 +29,11 @@ minima:
   date_format: "%B %-d, %Y"
 
 header_pages:
-  - blog/index.html
+  - start-here.md
   - style/index.md
   - gifts/index.md
   - culture/index.md
-  - about.md
-  - start-here.md
-  - contact.md
+  - blog/index.html
 
 # Build settings
 markdown: kramdown
@@ -49,6 +47,10 @@ plugins:
   - jekyll-seo-tag
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-paginate
+
+paginate: 5
+paginate_path: "/blog/page/:num/"
 
 feed:
   path: feed.xml

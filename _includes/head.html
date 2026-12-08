@@ -17,6 +17,8 @@
 
   {%- if page.url == "/" or page.title == nil -%}
   <title>{{ site.title }}</title>
+  {%- elsif paginator and paginator.page > 1 -%}
+  <title>{{ page.title }} — Page {{ paginator.page }} | {{ site.short_title | default: site.title }}</title>
   {%- else -%}
   <title>{{ page.title }} | {{ site.short_title | default: site.title }}</title>
   {%- endif %}

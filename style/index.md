@@ -82,12 +82,14 @@ Repair is the most underrated part of luxury. A well-made coat with a replaced l
 ## A short style checklist
 
 <div class="luxe-checklist" markdown="1">
+<span class="luxe-checklist__stamp" aria-hidden="true"><strong>06</strong>checks</span>
 
-- ✅ I have read the fabric composition, not just the brand.
-- ✅ The shoulders and rise fit without alteration.
-- ✅ It works with at least three things I already own.
-- ✅ I can name where I will wear it in the next month.
-- ✅ I know how it needs to be washed or cleaned.
-- ✅ The cost per wear makes sense for my routine.
+
+- I have read the fabric composition, not just the brand.
+- The shoulders and rise fit without alteration.
+- It works with at least three things I already own.
+- I can name where I will wear it in the next month.
+- I know how it needs to be washed or cleaned.
+- The cost per wear makes sense for my routine.
 
 </div>

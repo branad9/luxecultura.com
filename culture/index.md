@@ -81,12 +81,14 @@ Nothing is timeless. Hemlines, lapels, dial sizes and bag proportions all move. 
 ## A short culture checklist
 
 <div class="luxe-checklist" markdown="1">
+<span class="luxe-checklist__stamp" aria-hidden="true"><strong>06</strong>checks</span>
 
-- ✅ I understand roughly how this object was made.
-- ✅ I know which parts are handmade and which are machine-made.
-- ✅ I can name the material and how it ages.
-- ✅ I know where it can be repaired or serviced.
-- ✅ The heritage claim is documented, not just repeated.
-- ✅ I am buying it to use, not to archive.
+
+- I understand roughly how this object was made.
+- I know which parts are handmade and which are machine-made.
+- I can name the material and how it ages.
+- I know where it can be repaired or serviced.
+- The heritage claim is documented, not just repeated.
+- I am buying it to use, not to archive.
 
 </div>

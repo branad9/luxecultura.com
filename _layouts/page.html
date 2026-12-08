@@ -1,0 +1,27 @@
+---
+layout: default
+---
+
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.short_title | default: site.title }}</span>
+      <h1 class="luxe-hero__title">{{ page.title }}</h1>
+      {% if page.description %}
+      <p class="luxe-hero__lede">{{ page.description }}</p>
+      {% endif %}
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.short_title | default: site.title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    {{ content }}
+  </div>
+</article>
