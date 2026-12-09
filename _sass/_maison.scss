@@ -876,6 +876,51 @@ button:focus-visible,
   text-underline-offset: 2px;
 }
 
+// --- Content tables --------------------------------------------------------
+
+.page-body .post-content,
+.post-content {
+  table {
+    color: $m-ink;
+    border: 0;
+  }
+
+  tr,
+  tr:nth-child(even) {
+    background-color: transparent;
+  }
+
+  tr:nth-child(even) {
+    background-color: $m-paper-deep;
+  }
+
+  th,
+  td {
+    border: 0;
+    border-bottom: 1px solid $m-line-strong;
+  }
+
+  th {
+    border-top: 1px solid $m-line-strong;
+    background: $m-paper-deep;
+    color: $m-ink;
+    font-family: "Inter", sans-serif;
+    font-size: 0.62rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  @media (max-width: 767px) {
+    table {
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+  }
+}
+
 // --- Dark mode -------------------------------------------------------------
 
 html[data-theme="dark"] {
@@ -1133,13 +1178,31 @@ html[data-theme="dark"] {
     color: #e7ddce;
   }
 
-  .post-content th {
-    background: $m-dark-panel;
-  }
+  .post-content {
+    table {
+      color: $m-dark-text;
+    }
 
-  .post-content th,
-  .post-content td {
-    border-color: $m-dark-line;
+    tr,
+    tr:nth-child(even) {
+      background-color: transparent;
+    }
+
+    tr:nth-child(even) {
+      background-color: $m-dark-panel;
+    }
+
+    th,
+    td {
+      border: 0;
+      border-bottom: 1px solid $m-dark-line;
+    }
+
+    th {
+      border-top: 1px solid $m-dark-line;
+      background: $m-dark-panel;
+      color: $m-dark-text;
+    }
   }
 
   .search-page-form input,
