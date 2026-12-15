@@ -1,0 +1,51 @@
+{{- $title := site.Title -}}
+{{- if .IsHome -}}
+  {{- $title = site.Title -}}
+{{- else if and (eq .Section "posts") (eq .Kind "section") -}}
+  {{- $title = printf "Journal | %s" (site.Params.short_title | default site.Title) -}}
+  {{- with .Paginator }}{{ if gt .PageNumber 1 }}{{ $title = printf "Journal - Page %d | %s" .PageNumber (site.Params.short_title | default site.Title) }}{{ end }}{{ end -}}
+{{- else if .Title -}}
+  {{- $title = printf "%s | %s" .Title (site.Params.short_title | default site.Title) -}}
+{{- end -}}
+{{- $desc := .Description | default site.Params.description -}}
+{{- $img := .Params.image | default site.Params.logo | absURL -}}
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-storage-key" content="lc-theme">
+  <meta name="search-index" content="{{ "search.json" | relURL }}">
+
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('lc-theme');
+        var dark = stored === 'dark' || (!stored && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (dark) document.documentElement.setAttribute('data-theme', 'dark');
+      } catch (e) {}
+    })();
+  </script>
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ $desc }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta name="author" content="{{ site.Params.author.name }}">
+  <meta name="keywords" content="{{ with .Params.keywords }}{{ . }}{{ else }}{{ site.Params.keywords }}{{ end }}">
+
+  <meta property="og:site_name" content="{{ site.Title }}">
+  <meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta property="og:description" content="{{ $desc }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <meta property="og:type" content="{{ if and .IsPage (eq .Section "posts") }}article{{ else }}website{{ end }}">
+  <meta property="og:image" content="{{ $img }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }}{{ end }}">
+  <meta name="twitter:description" content="{{ $desc }}">
+  {{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" title="{{ site.Title }}" href="{{ .RelPermalink }}">{{ end }}
+  <meta name="theme-color" content="#faf7f2" data-light="#faf7f2" data-dark="#12100d">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ "assets/main.css" | relURL }}">
+  <link rel="icon" type="image/svg+xml" href="{{ "assets/img/favicon.svg" | relURL }}">
+</head>

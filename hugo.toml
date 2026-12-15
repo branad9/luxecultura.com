@@ -1,0 +1,67 @@
+baseURL = "https://luxecultura.com/"
+title = "Luxe Cultura | Luxury Style, Gifts & Lifestyle Guides"
+defaultContentLanguage = "en"
+buildFuture = false
+uglyURLs = false
+
+[pagination]
+  pagerSize = 5
+  path = "page"
+
+[permalinks.page]
+  posts = "/blog/:slug/"
+
+[permalinks.section]
+  posts = "/blog/"
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[params]
+  short_title = "Luxe Cultura"
+  description = "Luxury style inspiration, thoughtful gift ideas and lifestyle guides. Luxe Cultura explores refined living with honest, well-researched advice."
+  slogan = "Where luxury meets culture."
+  keywords = "luxury lifestyle blog, quiet luxury style, luxury gift ideas, capsule wardrobe, sustainable luxury, luxury fashion trends"
+  lead_endpoint = "https://docs.google.com/forms/d/e/1FAIpQLSc1iahrhsAxuATlMJTUrY842G5fYnlvJljyTKQDX_ANl1DhVQ/formResponse"
+  logo = "/assets/img/og-default.png"
+
+  [params.author]
+    name = "Arvind Sharma"
+    bio = "Arvind Sharma writes about luxury style, thoughtful gifting and refined everyday living from Mumbai. Luxe Cultura focuses on honest, well-researched advice rather than hype."
+    location = "Mumbai, India"
+
+[markup.goldmark.renderer]
+  unsafe = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON", "ROBOTS", "LLMS"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML"]
+  page = ["HTML"]
+
+[outputFormats.RSS]
+  mediaType = "application/rss+xml"
+  baseName = "feed"
+
+[outputFormats.JSON]
+  mediaType = "application/json"
+  baseName = "search"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.ROBOTS]
+  mediaType = "text/plain"
+  baseName = "robots"
+  isPlainText = true
+  notAlternative = true
+
+[outputFormats.LLMS]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
+[sitemap]
+  filename = "sitemap.xml"

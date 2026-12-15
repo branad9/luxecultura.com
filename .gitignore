@@ -1,9 +1,12 @@
+# Hugo
+/public/
+/resources/
+.hugo_build.lock
+
+# Jekyll (legacy)
 _site/
+.sass-cache/
 .jekyll-cache/
 .jekyll-metadata
-.sass-cache/
 Gemfile.lock
-vendor/bundle/
-node_modules/
-.DS_Store
-Thumbs.db
+vendor/

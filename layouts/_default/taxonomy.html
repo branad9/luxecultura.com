@@ -1,0 +1,32 @@
+{{ define "main" }}
+{{- $subtitle := printf "Essays tagged %q." .Title -}}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">{{ .Title }}</h1>
+      <p class="luxe-hero__lede">{{ $subtitle }}</p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    <p class="luxe-intro">Essays tagged <strong>{{ .Title }}</strong>. You can also browse <a href="{{ "/tags/" | relURL }}">all topics</a>.</p>
+    <ul class="luxe-tag-list">
+      {{- range .Pages.ByDate.Reverse }}
+      <li>
+        <span class="luxe-tag-list__date">{{ .Date.Format "Jan 2, 2006" }}</span>
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </li>
+      {{- end }}
+    </ul>
+  </div>
+</article>
+{{ end }}

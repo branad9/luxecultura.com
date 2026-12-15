@@ -1,0 +1,38 @@
+{{- $p := .RelPermalink -}}
+<header class="site-header" role="banner" data-sticky-nav>
+  <div class="wrapper">
+    <a class="site-title" rel="author" href="{{ "/" | relURL }}">{{ site.Params.short_title | default site.Title }}</a>
+    <nav class="site-nav">
+      <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+      <label for="nav-trigger">
+        <span class="menu-icon">
+          <svg viewBox="0 0 18 15" width="18px" height="15px" aria-hidden="true">
+            <path d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.032C17.335,0,18,0.665,18,1.484L18,1.484z M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.032C17.335,6.031,18,6.696,18,7.516L18,7.516z M18,13.516C18,14.335,17.335,15,16.516,15H1.484 C0.665,15,0,14.335,0,13.516l0,0c0-0.82,0.665-1.483,1.484-1.483h15.032C17.335,12.031,18,12.695,18,13.516L18,13.516z"/>
+          </svg>
+          <span class="sr-only">Menu</span>
+        </span>
+      </label>
+
+      <div class="trigger">
+        <a class="page-link{{ if eq $p "/start-here/" }} is-active{{ end }}" href="{{ "/start-here/" | relURL }}"{{ if eq $p "/start-here/" }} aria-current="page"{{ end }}>Start Here</a>
+        <a class="page-link{{ if or (eq $p "/style/") (hasPrefix $p "/style/") }} is-active{{ end }}" href="{{ "/style/" | relURL }}"{{ if or (eq $p "/style/") (hasPrefix $p "/style/") }} aria-current="page"{{ end }}>Style</a>
+        <a class="page-link{{ if or (eq $p "/gifts/") (hasPrefix $p "/gifts/") }} is-active{{ end }}" href="{{ "/gifts/" | relURL }}"{{ if or (eq $p "/gifts/") (hasPrefix $p "/gifts/") }} aria-current="page"{{ end }}>Gifts</a>
+        <a class="page-link{{ if or (eq $p "/culture/") (hasPrefix $p "/culture/") }} is-active{{ end }}" href="{{ "/culture/" | relURL }}"{{ if or (eq $p "/culture/") (hasPrefix $p "/culture/") }} aria-current="page"{{ end }}>Culture</a>
+        <a class="page-link{{ if or (eq .Section "posts") (hasPrefix $p "/blog/") }} is-active{{ end }}" href="{{ "/blog/" | relURL }}"{{ if or (eq .Section "posts") (hasPrefix $p "/blog/") }} aria-current="page"{{ end }}>Journal</a>
+
+        <form class="luxe-nav-search" action="{{ "/search/" | relURL }}" method="get" role="search">
+          <label class="sr-only" for="nav-search">Search Luxe Cultura</label>
+          <input type="search" id="nav-search" name="q" placeholder="Search" autocomplete="off">
+          <button type="submit" aria-label="Search">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="16.5" y1="16.5" x2="21" y2="21"></line></svg>
+          </button>
+        </form>
+
+        <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path></svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,96 @@
+{{ define "main" }}
+<section class="home-hero">
+  <div class="home-hero__grid">
+    <div class="home-hero__copy">
+      <span class="eyebrow">Independent luxury notes</span>
+      <h1>Where luxury meets culture.</h1>
+      <p class="lede">Luxe Cultura is about the quieter side of luxury: how things are made, why they last, and how to choose well without chasing a logo.</p>
+      <div class="home-hero__meta" aria-label="Site sections">
+        <span>Style</span>
+        <span>Gifts</span>
+        <span>Culture</span>
+      </div>
+    </div>
+    <div class="home-hero__seal" aria-hidden="true">
+      <span class="home-hero__monogram">LC</span>
+      <span class="home-hero__line"></span>
+      <span class="home-hero__caption">Luxe Cultura</span>
+      <span class="home-hero__sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</section>
+
+<h2 class="section-title">Explore <span>Three ways in</span></h2>
+<div class="explore-grid">
+  <a class="explore-card" href="{{ "/style/" | relURL }}">
+    <h3>Style</h3>
+    <p>Quiet luxury, capsule wardrobes, fabric and fit ? dressing well without the noise.</p>
+  </a>
+  <a class="explore-card" href="{{ "/gifts/" | relURL }}">
+    <h3>Gifts</h3>
+    <p>Thoughtful luxury gifts by budget, occasion and personality, with presentation ideas.</p>
+  </a>
+  <a class="explore-card" href="{{ "/culture/" | relURL }}">
+    <h3>Culture</h3>
+    <p>Craft, heritage, exhibitions and the stories behind the things we collect.</p>
+  </a>
+</div>
+
+<section class="luxe-standard" aria-labelledby="luxe-standard-title">
+  <div class="luxe-standard__intro">
+    <span class="eyebrow">The house standard</span>
+    <h2 id="luxe-standard-title">Fewer things, chosen properly.</h2>
+    <p class="luxe-standard__quote">Luxury is not the loudest object in the room. It is the one that still feels right after the season has passed.</p>
+  </div>
+  <ol class="luxe-standard__list">
+    <li>
+      <span>01</span>
+      <div>
+        <h3>Materials before labels</h3>
+        <p>We start with fibre, construction and finish, then ask whether the name on the inside adds anything worth paying for.</p>
+      </div>
+    </li>
+    <li>
+      <span>02</span>
+      <div>
+        <h3>Use before display</h3>
+        <p>A useful object earns its place. Fit, care and repair matter more than a photograph-ready first impression.</p>
+      </div>
+    </li>
+    <li>
+      <span>03</span>
+      <div>
+        <h3>Honesty before hype</h3>
+        <p>No invented expertise and no breathless claims. If something is not worth the money, the essay says so.</p>
+      </div>
+    </li>
+  </ol>
+</section>
+
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- if gt (len $posts) 0 -}}
+<h2 class="section-title">Latest <span>Journal</span></h2>
+<ul class="luxe-post-list">
+  {{- range first 5 $posts }}
+  <li>
+    <span class="post-meta">{{ .Date.Format "January 2, 2006" }} &middot; {{ .Params.author | default site.Params.author.name }}</span>
+    <a class="post-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{ with .Description }}<p class="post-excerpt">{{ . }}</p>{{ else }}<p class="post-excerpt">{{ .Summary | plainify | truncate 160 }}</p>{{ end }}
+  </li>
+  {{- end }}
+</ul>
+<p><a href="{{ "/blog/" | relURL }}">Read the full journal &rarr;</a></p>
+{{- else -}}
+<h2 class="section-title">Latest <span>Journal</span></h2>
+<div class="empty-state">
+  <p>The first essays are being researched and written. Luxury writing should be useful a year after publication, so each piece takes a little longer than a trend round-up.</p>
+  <p>While you wait, the three sections above cover style, gifting and culture. You can also <a href="{{ "/feed.xml" | relURL }}">subscribe to the RSS feed</a>.</p>
+</div>
+{{- end }}
+
+<section class="about-teaser">
+  <h2 class="section-title" style="margin-top:0;">Who writes this</h2>
+  <p>{{ site.Params.author.bio }}</p>
+  <p><a href="{{ "/about/" | relURL }}">More about Luxe Cultura &rarr;</a></p>
+</section>
+{{ end }}

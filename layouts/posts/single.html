@@ -1,0 +1,36 @@
+{{ define "main" }}
+<header class="luxe-hero luxe-hero--post">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>Journal</span>
+      <h1 class="luxe-hero__title p-name" itemprop="name headline">{{ .Title }}</h1>
+      {{ with .Description }}<p class="luxe-hero__lede">{{ . }}</p>{{ end }}
+      <p class="luxe-hero__meta">
+        <time class="dt-published" datetime="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}" itemprop="datePublished">{{ .Date.Format "January 2, 2006" }}</time>
+        {{ with (.Params.author | default site.Params.author.name) }} &middot; <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ . }}</span></span>{{ end }}
+      </p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">The journal</span>
+    </div>
+  </div>
+</header>
+
+<article class="post h-entry" itemscope itemtype="http://schema.org/BlogPosting">
+  <div class="post-content e-content" itemprop="articleBody">
+    {{ .Content }}
+  </div>
+
+  <p class="post-disclosure">Some links in this article may be affiliate links. See the <a href="{{ "/disclosure/" | relURL }}">affiliate disclosure</a>.</p>
+
+  <nav class="post-pagination" aria-label="Post navigation">
+    <span>{{ with .PrevInSection }}<a href="{{ .RelPermalink }}">&larr; Previous</a>{{ end }}</span>
+    <span>{{ with .NextInSection }}<a href="{{ .RelPermalink }}">Next &rarr;</a>{{ end }}</span>
+  </nav>
+
+  <a class="u-url" href="{{ .RelPermalink }}" hidden></a>
+</article>
+{{ end }}

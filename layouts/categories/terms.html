@@ -1,0 +1,39 @@
+{{ define "main" }}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">Topics</h1>
+      <p class="luxe-hero__lede">Every Luxe Cultura essay, grouped by the topics it covers.</p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    <p class="luxe-intro">Every essay on the site, grouped by the topics it covers. If you are not sure where to start, the <a href="{{ "/start-here/" | relURL }}">Start Here path</a> puts the guides in a sensible order.</p>
+
+    {{- range .Data.Terms.Alphabetical }}
+    <section class="luxe-tag-group" id="{{ .Page.Title | urlize }}">
+      <h2 class="luxe-tag-group__title">{{ .Page.Title }} <span>{{ .Count }}</span></h2>
+      <ul class="luxe-tag-list">
+        {{- range .Pages.ByDate.Reverse }}
+        <li>
+          <span class="luxe-tag-list__date">{{ .Date.Format "Jan 2, 2006" }}</span>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    <p class="luxe-archive-footer">Prefer a single chronological list? Use the <a href="{{ "/archive/" | relURL }}">archive</a> or the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a>.</p>
+  </div>
+</article>
+{{ end }}

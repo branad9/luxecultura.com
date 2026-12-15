@@ -1,0 +1,31 @@
+{{ define "main" }}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">Page not found</h1>
+      <p class="luxe-hero__lede">That page does not exist. Here are some useful places to start.</p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    <p><em>The page you were looking for has moved or never existed. No harm done ? the useful parts of the site are easy to find.</em></p>
+    <ul>
+      <li><a href="{{ "/" | relURL }}">Home</a> ? start here.</li>
+      <li><a href="{{ "/style/" | relURL }}">Style</a> ? quiet luxury, fabric and fit.</li>
+      <li><a href="{{ "/gifts/" | relURL }}">Gifts</a> ? thoughtful luxury gifts by budget.</li>
+      <li><a href="{{ "/culture/" | relURL }}">Culture</a> ? craft, heritage and repair.</li>
+      <li><a href="{{ "/blog/" | relURL }}">Blog</a> ? every essay in one place.</li>
+      <li><a href="{{ "/contact/" | relURL }}">Contact</a> ? report a broken link or ask a question.</li>
+    </ul>
+  </div>
+</article>
+{{ end }}

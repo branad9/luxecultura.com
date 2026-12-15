@@ -1,0 +1,35 @@
+# {{ site.Params.short_title | default site.Title }}
+
+> {{ site.Params.description }}
+
+Luxe Cultura is an independent editorial site about luxury style, thoughtful gifting and refined everyday living. It does not sell products and does not authenticate or appraise them. Content is written for people who want to choose well, understand materials and spend deliberately.
+
+## Start here
+
+- [Start Here]({{ "/start-here/" | absURL }}): A short path through the site.
+- [Style]({{ "/style/" | absURL }}): Quiet luxury, capsule wardrobes, fabric, fit and cost per wear.
+- [Gifts]({{ "/gifts/" | absURL }}): Thoughtful luxury gifts by budget and occasion.
+- [Culture]({{ "/culture/" | absURL }}): Craft, heritage and the stories behind objects.
+- [Journal]({{ "/blog/" | absURL }}): The latest essays, five per page.
+- [Archive]({{ "/archive/" | absURL }}): Every essay, grouped by year.
+- [Topics]({{ "/tags/" | absURL }}): Every essay, grouped by topic.
+- [HTML sitemap]({{ "/sitemap/" | absURL }}): Every page in one index.
+
+## Journal
+{{ range where site.RegularPages "Section" "posts" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ (.Description | default (.Summary | plainify) | plainify | truncate 140) }}
+{{- end }}
+
+## About the site
+
+- [About Luxe Cultura]({{ "/about/" | absURL }}): Who writes the site, why it exists and how it is funded.
+- [Contact]({{ "/contact/" | absURL }}): Send a question or correction through the contact form.
+- [Affiliate Disclosure]({{ "/disclosure/" | absURL }}): How affiliate links are used.
+- [Privacy Policy]({{ "/privacy/" | absURL }}): What is collected and why.
+- [Terms of Use]({{ "/terms/" | absURL }}): Terms for using the site.
+
+## Feeds and indexes
+
+- [RSS feed]({{ "/feed.xml" | absURL }})
+- [XML sitemap]({{ "/sitemap.xml" | absURL }})
+- [robots.txt]({{ "/robots.txt" | absURL }})

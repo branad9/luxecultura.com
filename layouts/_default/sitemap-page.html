@@ -1,0 +1,66 @@
+{{ define "main" }}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="luxe-hero__lede">{{ . }}</p>{{ end }}
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    <p class="luxe-intro">A plain-text index of the whole site. Use it when you want to reach a page directly rather than browse the Journal. Search engines can use the <a href="{{ "/sitemap.xml" | relURL }}">XML sitemap</a> instead.</p>
+
+    <section class="luxe-sitemap-section">
+      <h2>Start here</h2>
+      <ul class="luxe-sitemap-list">
+        <li><a href="{{ "/" | relURL }}">Home</a></li>
+        <li><a href="{{ "/start-here/" | relURL }}">Start Here</a></li>
+        <li><a href="{{ "/style/" | relURL }}">Style</a></li>
+        <li><a href="{{ "/gifts/" | relURL }}">Gifts</a></li>
+        <li><a href="{{ "/culture/" | relURL }}">Culture</a></li>
+      </ul>
+    </section>
+
+    <section class="luxe-sitemap-section">
+      <h2>Journal</h2>
+      <ul class="luxe-sitemap-list">
+        <li><a href="{{ "/blog/" | relURL }}">Journal ? latest essays</a></li>
+        {{- range (where site.RegularPages "Section" "posts") }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+        {{- end }}
+        <li><a href="{{ "/archive/" | relURL }}">Full archive by year</a></li>
+        <li><a href="{{ "/tags/" | relURL }}">Browse by topic</a></li>
+      </ul>
+    </section>
+
+    <section class="luxe-sitemap-section">
+      <h2>The Site</h2>
+      <ul class="luxe-sitemap-list">
+        <li><a href="{{ "/about/" | relURL }}">About Luxe Cultura</a></li>
+        <li><a href="{{ "/contact/" | relURL }}">Contact</a></li>
+        <li><a href="{{ "/search/" | relURL }}">Search</a></li>
+        <li><a href="{{ "/feed.xml" | relURL }}">RSS feed</a></li>
+        <li><a href="{{ "/llms.txt" | relURL }}">llms.txt</a></li>
+      </ul>
+    </section>
+
+    <section class="luxe-sitemap-section">
+      <h2>Legal</h2>
+      <ul class="luxe-sitemap-list">
+        <li><a href="{{ "/disclosure/" | relURL }}">Affiliate Disclosure</a></li>
+        <li><a href="{{ "/privacy/" | relURL }}">Privacy Policy</a></li>
+        <li><a href="{{ "/terms/" | relURL }}">Terms of Use</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+{{ end }}

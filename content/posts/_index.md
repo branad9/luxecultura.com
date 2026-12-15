@@ -1,0 +1,4 @@
+---
+title: Journal
+url: /blog/
+---

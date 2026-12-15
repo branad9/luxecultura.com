@@ -1,0 +1,40 @@
+{{ define "main" }}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">{{ .Title }}</h1>
+      {{ with .Description }}<p class="luxe-hero__lede">{{ . }}</p>{{ end }}
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    <p class="luxe-intro">The complete index of everything published here, newest first. If you prefer a shorter feed, the <a href="{{ "/blog/" | relURL }}">Journal</a> shows five recent entries at a time; this page holds the full list.</p>
+
+    {{- range (where site.RegularPages "Section" "posts").GroupByDate "2006" }}
+    <section class="luxe-archive-year">
+      <h2 class="luxe-archive-year__title">{{ .Key }}</h2>
+      <ul class="luxe-archive-list">
+        {{- range .Pages }}
+        <li>
+          <span class="luxe-archive-list__date">{{ .Date.Format "Jan 2" }}</span>
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          {{ with .Description }}<span class="luxe-archive-list__sub">{{ . | plainify | truncate 120 }}</span>{{ end }}
+        </li>
+        {{- end }}
+      </ul>
+    </section>
+    {{- end }}
+
+    <p class="luxe-archive-footer">Looking for a particular page rather than an essay? Use the <a href="{{ "/tags/" | relURL }}">topic index</a>, the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a> or the <a href="{{ "/search/" | relURL }}">search page</a>.</p>
+  </div>
+</article>
+{{ end }}

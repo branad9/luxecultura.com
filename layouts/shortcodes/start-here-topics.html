@@ -1,0 +1,20 @@
+{{- $slugs := slice "style" "lifestyle" "gifts" "culture" -}}
+{{- $names := slice "Style" "Lifestyle" "Gifts" "Culture" -}}
+{{- range $i, $slug := $slugs -}}
+  {{- $posts := where site.RegularPages "Params.categories" "intersect" (slice $slug) -}}
+  {{- if eq (len $posts) 0 -}}
+    {{- $term := site.Taxonomies.categories.Get $slug -}}
+    {{- if $term }}{{ $posts = $term.Pages }}{{ end -}}
+  {{- end -}}
+  {{- $posts = sort $posts "Date" "desc" -}}
+  {{- if gt (len $posts) 0 -}}
+## {{ index $names $i }}
+
+<ul>
+  {{- range first 5 $posts }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a>: {{ .Description }}</li>
+  {{- end }}
+</ul>
+{{- if gt (len $posts) 5 }}<p><em>{{ sub (len $posts) 5 }} more in this topic. <a href="{{ "/blog/" | relURL }}">Browse all posts</a>.</em></p>{{ end -}}
+  {{- end -}}
+{{- end -}}

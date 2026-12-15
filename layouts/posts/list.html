@@ -1,0 +1,47 @@
+{{ define "main" }}
+{{- $p := .Paginate .Pages -}}
+<header class="luxe-hero">
+  <div class="luxe-hero__frame">
+    <div class="luxe-hero__copy">
+      <span class="luxe-eyebrow"><span class="luxe-eyebrow__rule"></span>{{ site.Params.short_title | default site.Title }}</span>
+      <h1 class="luxe-hero__title">Journal</h1>
+      <p class="luxe-hero__lede">Every essay on Luxe Cultura, five at a time.</p>
+    </div>
+    <div class="luxe-hero__seal" aria-hidden="true">
+      <span class="luxe-hero__monogram">LC</span>
+      <span class="luxe-hero__seal-line"></span>
+      <span class="luxe-hero__seal-caption">{{ site.Params.short_title | default site.Title }}</span>
+      <span class="luxe-hero__seal-sub">Quiet luxury, considered</span>
+    </div>
+  </div>
+</header>
+
+<article class="page-body">
+  <div class="post-content e-content">
+    {{- if gt (len $p.Pages) 0 -}}
+      <div class="luxe-post-list">
+      {{- range $p.Pages }}
+      <article class="post-preview">
+        <span class="post-meta">{{ .Date.Format "January 2, 2006" }} &middot; {{ .Params.author | default site.Params.author.name }}</span>
+        <a class="post-link" href="{{ .RelPermalink }}">{{ .Title }}</a>
+        {{ with .Description }}<p class="post-excerpt">{{ . }}</p>{{ else }}<p class="post-excerpt">{{ .Summary | plainify | truncate 160 }}</p>{{ end }}
+      </article>
+      {{- end }}
+      </div>
+
+      {{ partial "pagination.html" (dict "paginator" $p) }}
+
+      <p class="journal-archive-link">Prefer the full list? <a href="{{ "/archive/" | relURL }}">Browse the archive by year</a> or the <a href="{{ "/sitemap/" | relURL }}">HTML sitemap</a>.</p>
+    {{- else -}}
+      <p class="luxe-intro">The <a href="{{ "/start-here/" | relURL }}">first essays are being researched</a> and written. Good luxury writing should still be useful a year after publication, so each piece takes a little longer than a trend round-up.</p>
+      <p>While you wait, these sections cover the questions readers ask most:</p>
+      <ul>
+        <li><a href="{{ "/style/" | relURL }}">Style</a> ? quiet luxury, capsule wardrobes and cost per wear.</li>
+        <li><a href="{{ "/gifts/" | relURL }}">Gifts</a> ? thoughtful luxury gifts by budget and occasion.</li>
+        <li><a href="{{ "/culture/" | relURL }}">Culture</a> ? craft, heritage and the stories behind objects.</li>
+      </ul>
+      <p>You can also <a href="{{ "/feed.xml" | relURL }}">subscribe to the RSS feed</a> to see new essays as they are published.</p>
+    {{- end -}}
+  </div>
+</article>
+{{ end }}
