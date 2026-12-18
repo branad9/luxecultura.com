@@ -81,6 +81,7 @@ Navy trousers, cream trousers, a grey knit, a white shirt, a striped tee, a ligh
 
 ## Packing checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have checked the weather and the activities for the trip
 - My palette is limited to two or three neutrals
 - Every top works with every bottom
@@ -88,6 +89,7 @@ Navy trousers, cream trousers, a grey knit, a white shirt, a striped tee, a ligh
 - My shoes are limited to two or three pairs
 - Essentials and valuables are in my carry-on
 - I have left space for souvenirs
+</div>
 
 ## Final thoughts
 

@@ -96,6 +96,7 @@ An entrance sets the tone. Keep a small area for keys, shoes and coats, with a h
 
 ## A small-space checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have removed clutter and left some empty space
 - I have chosen a restrained colour palette
 - The lighting is warm, layered and flexible
@@ -103,6 +104,7 @@ An entrance sets the tone. Keep a small area for keys, shoes and coats, with a h
 - I have layered textures, with good bedding and soft furnishings
 - Storage is hidden, and surfaces are clear
 - The furniture is in proportion with the room
+</div>
 
 ## Final thoughts
 

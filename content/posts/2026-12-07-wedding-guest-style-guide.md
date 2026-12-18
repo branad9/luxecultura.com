@@ -78,6 +78,7 @@ Absolutely. Renting an outfit, buying second-hand or restyling something you alr
 
 ## A wedding guest checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have read the full invitation and any wedding website
 - I have checked the dress code, time of day and venue
 - I know whether there are cultural or religious customs to follow
@@ -85,6 +86,7 @@ Absolutely. Renting an outfit, buying second-hand or restyling something you alr
 - My shoes suit the ground and are comfortable
 - I have a layer for cold weather or a place of worship
 - I have tried the outfit on in good time
+</div>
 
 ## Final thoughts
 

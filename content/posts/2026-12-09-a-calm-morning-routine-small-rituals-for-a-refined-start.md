@@ -94,12 +94,14 @@ Over time, small habits form a routine that feels natural.
 
 ## A morning checklist
 
+<div class="luxe-checklist" markdown="1">
 - I prepared my clothes and bag the night before
 - I woke up to a gentle alarm and left my phone for a few minutes
 - I did one small ritual that I enjoy
 - I got dressed without rushing
 - I had something to eat or drink
 - I left with a few spare minutes
+</div>
 
 ## Final thoughts
 

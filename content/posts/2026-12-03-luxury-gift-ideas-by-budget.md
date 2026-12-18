@@ -75,12 +75,14 @@ For a milestone such as a big birthday, anniversary or graduation, think about l
 
 ## Gift checklist
 
+<div class="luxe-checklist" markdown="1">
 -  I have thought about the person’s routine and style
 -  The gift fits my budget without stress
 -  I have checked size, colour and materials
 -  I have read the return policy and can include a gift receipt
 -  I have checked the delivery date
 -  I have planned simple, tidy presentation
+</div>
 
 
 ## Final thoughts

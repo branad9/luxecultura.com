@@ -88,6 +88,7 @@ Buying directly from artists, or from galleries that represent them fairly, supp
 
 ## A beginner’s checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have looked at a lot of art before buying
 - I have set a budget that includes framing and shipping
 - I am buying what I love, not what I think will rise in value
@@ -95,6 +96,7 @@ Buying directly from artists, or from galleries that represent them fairly, supp
 - I have checked the condition and kept the paperwork
 - I have planned how to frame and hang it
 - I know how to protect it from light, damp and heat
+</div>
 
 ## Final thoughts
 

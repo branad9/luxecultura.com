@@ -96,6 +96,7 @@ A short, specific note thanking someone for their help can mean more than a purc
 
 ## A workplace-gift checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have checked the company policy and any compliance rules
 - The gift is appropriate for the relationship and the occasion
 - The cost is modest and consistent
@@ -103,6 +104,7 @@ A short, specific note thanking someone for their help can mean more than a purc
 - It is not personal, alcoholic or likely to be misread
 - I have added a short, handwritten note
 - I will give it discreetly and at a suitable time
+</div>
 
 ## Final thoughts
 

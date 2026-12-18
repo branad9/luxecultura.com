@@ -91,12 +91,14 @@ If you care about craft, you can look beyond the biggest names. Small makers, lo
 
 ## A craftsmanship checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have looked at the materials and how they feel
 - I have checked the stitching, seams and finishing, including the insides
 - I know whether the item can be repaired
 - I have asked who makes it and what guarantee is offered
 - I have treated marketing words with caution
 - I have judged the object itself, not only the label
+</div>
 
 ## Final thoughts
 

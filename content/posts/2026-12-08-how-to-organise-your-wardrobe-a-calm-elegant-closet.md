@@ -76,6 +76,7 @@ A system only works if it is easy to keep.
 
 ## A wardrobe checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have emptied the wardrobe and edited honestly
 - Clothes are grouped by type and colour
 - Knitwear is folded, and tailoring is on shaped hangers
@@ -83,6 +84,7 @@ A system only works if it is easy to keep.
 - Out-of-season items are clean and stored in breathable containers
 - I have a pile for repairs and a plan to deal with it
 - I have a simple routine to keep it tidy
+</div>
 
 ## Final thoughts
 

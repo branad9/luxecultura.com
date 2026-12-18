@@ -116,6 +116,7 @@ Choose your outfits for the week on Sunday evening, or lay out tomorrow’s clot
 
 ## A work-wardrobe checklist
 
+<div class="luxe-checklist" markdown="1">
 - I know my workplace dress code
 - I have a palette of two or three neutrals and an accent
 - I have a core set of tops, bottoms, layers and shoes that mix
@@ -123,6 +124,7 @@ Choose your outfits for the week on Sunday evening, or lay out tomorrow’s clot
 - The fabrics look smart and feel comfortable
 - I know how to care for and repair each piece
 - Every piece works with at least three others
+</div>
 
 ## Final thoughts
 

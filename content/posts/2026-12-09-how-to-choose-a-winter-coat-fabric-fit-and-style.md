@@ -101,6 +101,7 @@ A coat worn several days a week over many winters can be very good value, even a
 
 ## A winter-coat checklist
 
+<div class="luxe-checklist" markdown="1">
 - I know my climate, my commute and what I will wear under it
 - The fabric is dense, springy and mostly wool or another suitable fibre
 - The shoulders and sleeves fit properly over a thick layer
@@ -108,6 +109,7 @@ A coat worn several days a week over many winters can be very good value, even a
 - The lining, seams and buttons are neat and well made
 - I have chosen a colour I will wear with most outfits
 - I know how to care for it
+</div>
 
 ## Final thoughts
 

@@ -103,6 +103,7 @@ Pre-owned and vintage jewellery can offer character and value. Buy from sellers 
 
 ## A jewellery checklist
 
+<div class="luxe-checklist" markdown="1">
 - I know the metal and, if relevant, the karat or hallmark
 - I have chosen pieces I will wear every day
 - I have checked the clasps, settings and finish
@@ -110,6 +111,7 @@ Pre-owned and vintage jewellery can offer character and value. Buy from sellers 
 - I know how to clean and store each piece
 - I have considered skin sensitivities
 - I take jewellery off for swimming, exercise and cleaning
+</div>
 
 ## Final thoughts
 

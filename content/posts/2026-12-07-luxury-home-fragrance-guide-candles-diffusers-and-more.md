@@ -80,12 +80,14 @@ Home fragrance works best in moderation. Open windows regularly, give rooms a br
 
 ## A home fragrance checklist
 
+<div class="luxe-checklist" markdown="1">
 - I have chosen a scent family I enjoy
 - I have matched the scent to the room
 - I have checked for allergies and sensitivities in my household
 - I know how to trim and burn a candle safely
 - Candles sit on stable surfaces, away from flammable items
 - I never leave a lit candle unattended
+</div>
 
 ## Final thoughts
 
