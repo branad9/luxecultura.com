@@ -935,12 +935,103 @@ hr {
   margin-top: 2rem;
   font-size: 1.45rem;
 }
-.post-content ul,
-.post-content ol {
-  margin: 0 0 1.4rem 1.2rem;
+.post-content ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list),
+.post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) {
+  margin: 0 0 1.4rem 0;
+  padding: 0;
+  list-style: none;
 }
-.post-content li {
-  margin-bottom: 0.4rem;
+.post-content ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li,
+.post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li {
+  position: relative;
+  padding-left: 1.45rem;
+  margin-bottom: 0.55rem;
+  line-height: 1.75;
+}
+.post-content ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before {
+  content: "";
+  position: absolute;
+  left: 0.15rem;
+  top: 0.78em;
+  width: 0.42rem;
+  height: 0.42rem;
+  border: 1px solid #a9814a;
+  background: transparent;
+  transform: rotate(45deg);
+}
+.post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) {
+  counter-reset: lc-ol;
+}
+.post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li {
+  counter-increment: lc-ol;
+  padding-left: 2rem;
+}
+.post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before {
+  content: counter(lc-ol, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.05em;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #8a6532;
+}
+/* Keep checklist styling authoritative inside prose */
+.post-content .luxe-checklist ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list),
+.post-content .luxe-checklist ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) {
+  margin-left: 0;
+  padding-left: 0;
+  list-style: none;
+  counter-reset: luxe-check;
+}
+.post-content .luxe-checklist ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li,
+.post-content .luxe-checklist ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li {
+  position: relative;
+  padding: 0.72rem 0 0.72rem 2.4rem;
+  margin-bottom: 0;
+  border-bottom: 1px solid rgba(203, 182, 147, 0.5);
+}
+.post-content .luxe-checklist ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before,
+.post-content .luxe-checklist ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before {
+  counter-increment: luxe-check;
+  content: counter(luxe-check, decimal-leading-zero);
+  position: absolute;
+  left: 0;
+  top: 0.78rem;
+  width: auto;
+  height: auto;
+  border: 0;
+  background: none;
+  transform: none;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 0.82rem;
+  font-style: italic;
+  color: #866231;
+}
+.post-content .luxe-checklist ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li:last-child,
+.post-content .luxe-checklist ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li:last-child {
+  border-bottom: 0;
+}
+.footer-col ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.footer-col li::before {
+  content: none !important;
+}
+
+/* Dark mode support for prose bullets */
+html[data-theme=dark] .post-content ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li,
+html[data-theme=dark] .post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li {
+  color: #ddd2c0;
+}
+html[data-theme=dark] .post-content ul:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before {
+  border-color: #d1ae74;
+}
+html[data-theme=dark] .post-content ol:not(.luxe-archive-list):not(.luxe-tag-list):not(.luxe-sitemap-list):not(.luxe-journal__list) > li::before {
+  color: #e2c48e;
 }
 .post-content table {
   width: 100%;

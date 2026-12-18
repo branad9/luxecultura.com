@@ -8,7 +8,7 @@
   {{- end -}}
   {{- $posts = sort $posts "Date" "desc" -}}
   {{- if gt (len $posts) 0 -}}
-## {{ index $names $i }}
+<h2>{{ index $names $i }}</h2>
 
 <ul>
   {{- range first 5 $posts }}
