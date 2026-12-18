@@ -33,7 +33,7 @@
     <section class="luxe-sitemap-section">
       <h2>Journal</h2>
       <ul class="luxe-sitemap-list">
-        <li><a href="{{ "/blog/" | relURL }}">Journal ? latest essays</a></li>
+        <li><a href="{{ "/blog/" | relURL }}">Journal — latest essays</a></li>
         {{- range (where site.RegularPages "Section" "posts") }}
         <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
         {{- end }}
