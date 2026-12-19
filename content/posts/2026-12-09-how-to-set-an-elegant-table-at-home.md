@@ -108,14 +108,16 @@ If you are short of time, a single branch in a vase or a bowl of lemons can look
 
 ## A table-setting checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen a simple colour palette
-- Each place has a plate, cutlery, a napkin and a glass
-- The cutlery is placed in the order it will be used
-- Napkins are clean and pressed
-- Candles are unscented, low and safely placed
-- The centrepiece is low and does not block conversation
-- I have asked guests about allergies and dietary needs
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen a simple colour palette</li>
+<li>Each place has a plate, cutlery, a napkin and a glass</li>
+<li>The cutlery is placed in the order it will be used</li>
+<li>Napkins are clean and pressed</li>
+<li>Candles are unscented, low and safely placed</li>
+<li>The centrepiece is low and does not block conversation</li>
+<li>I have asked guests about allergies and dietary needs</li>
+</ul>
 </div>
 
 ## Final thoughts

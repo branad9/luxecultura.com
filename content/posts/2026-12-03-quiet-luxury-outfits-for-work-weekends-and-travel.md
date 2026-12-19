@@ -63,13 +63,15 @@ Below are outfit formulas for four situations. They use ordinary building blocks
 
 ## An outfit checklist
 
-<div class="luxe-checklist" markdown="1">
--  The palette is limited to two or three neutrals
--  The fit works at the shoulders, sleeves and hem
--  I have varied the textures, not just the colours
--  There is little or no visible branding
--  The pieces are clean, pressed and in good repair
--  I have chosen one good accessory
+<div class="luxe-checklist">
+<ul>
+<li>The palette is limited to two or three neutrals</li>
+<li>The fit works at the shoulders, sleeves and hem</li>
+<li>I have varied the textures, not just the colours</li>
+<li>There is little or no visible branding</li>
+<li>The pieces are clean, pressed and in good repair</li>
+<li>I have chosen one good accessory</li>
+</ul>
 </div>
 
 

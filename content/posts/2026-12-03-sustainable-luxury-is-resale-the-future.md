@@ -73,13 +73,15 @@ For more on mindful choices, browse our [Culture section](/culture/) and [Style 
 
 ## Quick checklist
 
-<div class="luxe-checklist" markdown="1">
--  I have asked whether I need this, or whether I already own something similar
--  I have looked at pre-owned options before buying new
--  I have checked the quality, materials and repairability
--  I have read the seller’s authentication process and return policy
--  I can name the certification or detail behind any “sustainable” claim
--  I have a plan to care for it and, later, pass it on
+<div class="luxe-checklist">
+<ul>
+<li>I have asked whether I need this, or whether I already own something similar</li>
+<li>I have looked at pre-owned options before buying new</li>
+<li>I have checked the quality, materials and repairability</li>
+<li>I have read the seller’s authentication process and return policy</li>
+<li>I can name the certification or detail behind any “sustainable” claim</li>
+<li>I have a plan to care for it and, later, pass it on</li>
+</ul>
 </div>
 
 

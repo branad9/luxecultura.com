@@ -61,13 +61,15 @@ If you have to prioritise, spend most on the pieces you wear most often and that
 
 ## A simple checklist before you buy
 
-<div class="luxe-checklist" markdown="1">
--  I have read the fabric composition and felt the cloth
--  The fit works on me, or I know a tailor who can adjust it
--  It goes with at least three things I already own
--  There is little or no visible branding
--  I know how to care for it and where to get it repaired
--  I can picture wearing it for years, not just this season
+<div class="luxe-checklist">
+<ul>
+<li>I have read the fabric composition and felt the cloth</li>
+<li>The fit works on me, or I know a tailor who can adjust it</li>
+<li>It goes with at least three things I already own</li>
+<li>There is little or no visible branding</li>
+<li>I know how to care for it and where to get it repaired</li>
+<li>I can picture wearing it for years, not just this season</li>
+</ul>
 </div>
 
 

@@ -100,12 +100,14 @@ Even the best fabric can be ruined by poor care. Wash less often, use gentle pro
 
 ## Your fabric checklist
 
-<div class="luxe-checklist" markdown="1">
--  I have read the fibre content and the care label
--  The fabric feels even and dense and recovers when squeezed
--  The seams, hems and buttons look well made
--  I know how I will wash and store the piece
--  The price makes sense for the fibre and construction
+<div class="luxe-checklist">
+<ul>
+<li>I have read the fibre content and the care label</li>
+<li>The fabric feels even and dense and recovers when squeezed</li>
+<li>The seams, hems and buttons look well made</li>
+<li>I know how I will wash and store the piece</li>
+<li>The price makes sense for the fibre and construction</li>
+</ul>
 </div>
 
 

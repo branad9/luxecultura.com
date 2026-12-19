@@ -75,13 +75,15 @@ For a milestone such as a big birthday, anniversary or graduation, think about l
 
 ## Gift checklist
 
-<div class="luxe-checklist" markdown="1">
--  I have thought about the person’s routine and style
--  The gift fits my budget without stress
--  I have checked size, colour and materials
--  I have read the return policy and can include a gift receipt
--  I have checked the delivery date
--  I have planned simple, tidy presentation
+<div class="luxe-checklist">
+<ul>
+<li>I have thought about the person’s routine and style</li>
+<li>The gift fits my budget without stress</li>
+<li>I have checked size, colour and materials</li>
+<li>I have read the return policy and can include a gift receipt</li>
+<li>I have checked the delivery date</li>
+<li>I have planned simple, tidy presentation</li>
+</ul>
 </div>
 
 

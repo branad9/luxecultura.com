@@ -96,14 +96,16 @@ A short, specific note thanking someone for their help can mean more than a purc
 
 ## A workplace-gift checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have checked the company policy and any compliance rules
-- The gift is appropriate for the relationship and the occasion
-- The cost is modest and consistent
-- I have considered dietary, cultural and religious needs
-- It is not personal, alcoholic or likely to be misread
-- I have added a short, handwritten note
-- I will give it discreetly and at a suitable time
+<div class="luxe-checklist">
+<ul>
+<li>I have checked the company policy and any compliance rules</li>
+<li>The gift is appropriate for the relationship and the occasion</li>
+<li>The cost is modest and consistent</li>
+<li>I have considered dietary, cultural and religious needs</li>
+<li>It is not personal, alcoholic or likely to be misread</li>
+<li>I have added a short, handwritten note</li>
+<li>I will give it discreetly and at a suitable time</li>
+</ul>
 </div>
 
 ## Final thoughts

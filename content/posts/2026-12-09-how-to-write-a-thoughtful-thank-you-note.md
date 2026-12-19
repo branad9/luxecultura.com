@@ -121,13 +121,15 @@ Customs around thank-you notes vary between countries and families. In some plac
 
 ## A thank-you note checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have used the person’s name
-- I have said clearly what I am thanking them for
-- I have included a specific detail
-- I have kept it short and sincere
-- I have ended warmly and signed my name
-- I will send it within a few days
+<div class="luxe-checklist">
+<ul>
+<li>I have used the person’s name</li>
+<li>I have said clearly what I am thanking them for</li>
+<li>I have included a specific detail</li>
+<li>I have kept it short and sincere</li>
+<li>I have ended warmly and signed my name</li>
+<li>I will send it within a few days</li>
+</ul>
 </div>
 
 ## Final thoughts

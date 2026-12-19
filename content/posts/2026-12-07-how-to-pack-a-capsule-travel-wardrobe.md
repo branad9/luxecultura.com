@@ -81,14 +81,16 @@ Navy trousers, cream trousers, a grey knit, a white shirt, a striped tee, a ligh
 
 ## Packing checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have checked the weather and the activities for the trip
-- My palette is limited to two or three neutrals
-- Every top works with every bottom
-- I have packed layers, not extra outfits
-- My shoes are limited to two or three pairs
-- Essentials and valuables are in my carry-on
-- I have left space for souvenirs
+<div class="luxe-checklist">
+<ul>
+<li>I have checked the weather and the activities for the trip</li>
+<li>My palette is limited to two or three neutrals</li>
+<li>Every top works with every bottom</li>
+<li>I have packed layers, not extra outfits</li>
+<li>My shoes are limited to two or three pairs</li>
+<li>Essentials and valuables are in my carry-on</li>
+<li>I have left space for souvenirs</li>
+</ul>
 </div>
 
 ## Final thoughts

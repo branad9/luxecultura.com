@@ -90,13 +90,15 @@ Good scarves often last for decades, so second-hand scarves can be a smart purch
 
 ## A silk-scarf checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen a size that suits how I want to wear it
-- I have checked the fibre content and the weave
-- The hems and printing are neat and even
-- The colours work with several outfits
-- I know the care instructions
-- I will store it folded, away from sunlight
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen a size that suits how I want to wear it</li>
+<li>I have checked the fibre content and the weave</li>
+<li>The hems and printing are neat and even</li>
+<li>The colours work with several outfits</li>
+<li>I know the care instructions</li>
+<li>I will store it folded, away from sunlight</li>
+</ul>
 </div>
 
 ## Final thoughts

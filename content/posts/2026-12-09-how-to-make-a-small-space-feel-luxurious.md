@@ -96,14 +96,16 @@ An entrance sets the tone. Keep a small area for keys, shoes and coats, with a h
 
 ## A small-space checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have removed clutter and left some empty space
-- I have chosen a restrained colour palette
-- The lighting is warm, layered and flexible
-- I have used a mirror to bounce light
-- I have layered textures, with good bedding and soft furnishings
-- Storage is hidden, and surfaces are clear
-- The furniture is in proportion with the room
+<div class="luxe-checklist">
+<ul>
+<li>I have removed clutter and left some empty space</li>
+<li>I have chosen a restrained colour palette</li>
+<li>The lighting is warm, layered and flexible</li>
+<li>I have used a mirror to bounce light</li>
+<li>I have layered textures, with good bedding and soft furnishings</li>
+<li>Storage is hidden, and surfaces are clear</li>
+<li>The furniture is in proportion with the room</li>
+</ul>
 </div>
 
 ## Final thoughts

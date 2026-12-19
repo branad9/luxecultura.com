@@ -82,13 +82,15 @@ If you are short of time, a good bottle of something, a box of quality chocolate
 
 ## A host-gift checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen something that is easy to enjoy and needs no work
-- I have considered allergies, diets and the household’s customs
-- The gift is modest, neat and simply presented
-- I have avoided strong fragrances and anything that creates work
-- I will give it on arrival, without expecting it to be served
-- I will send a short thank-you afterwards
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen something that is easy to enjoy and needs no work</li>
+<li>I have considered allergies, diets and the household’s customs</li>
+<li>The gift is modest, neat and simply presented</li>
+<li>I have avoided strong fragrances and anything that creates work</li>
+<li>I will give it on arrival, without expecting it to be served</li>
+<li>I will send a short thank-you afterwards</li>
+</ul>
 </div>
 
 ## Final thoughts

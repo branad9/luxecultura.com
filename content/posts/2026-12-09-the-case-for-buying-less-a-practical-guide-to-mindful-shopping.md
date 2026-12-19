@@ -93,14 +93,16 @@ Do not aim for perfection. A single change, such as a 24-hour pause, can make a 
 
 ## A mindful-shopping checklist
 
-<div class="luxe-checklist" markdown="1">
-- I keep a wish list and review it after a few weeks
-- I wait before buying, with a longer pause for bigger items
-- I ask whether I need it and whether I already own something similar
-- I think about cost per wear
-- I have a budget I can live with
-- I notice my shopping triggers
-- I choose quality and look after what I own
+<div class="luxe-checklist">
+<ul>
+<li>I keep a wish list and review it after a few weeks</li>
+<li>I wait before buying, with a longer pause for bigger items</li>
+<li>I ask whether I need it and whether I already own something similar</li>
+<li>I think about cost per wear</li>
+<li>I have a budget I can live with</li>
+<li>I notice my shopping triggers</li>
+<li>I choose quality and look after what I own</li>
+</ul>
 </div>
 
 ## Final thoughts

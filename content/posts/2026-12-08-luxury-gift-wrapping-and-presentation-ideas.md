@@ -84,13 +84,15 @@ Our [gifts section](/gifts/) has more ideas, including gift ideas for every budg
 
 ## A presentation checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen one colour palette and a simple idea
-- The paper is neat, with the tape hidden
-- The ribbon is tied tightly and centred
-- I have added a handwritten tag or note
-- I have considered reusable or recyclable materials
-- I have included a gift receipt where it helps
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen one colour palette and a simple idea</li>
+<li>The paper is neat, with the tape hidden</li>
+<li>The ribbon is tied tightly and centred</li>
+<li>I have added a handwritten tag or note</li>
+<li>I have considered reusable or recyclable materials</li>
+<li>I have included a gift receipt where it helps</li>
+</ul>
 </div>
 
 ## Final thoughts

@@ -124,13 +124,15 @@ If you only attend formal events occasionally, consider renting or buying second
 
 ## A dress code checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have read the full invitation for notes on dress
-- I have considered the time, venue and season
-- My outfit fits well and is clean and pressed
-- My shoes are polished and comfortable
-- I have kept accessories simple
-- I have asked the host if anything is unclear
+<div class="luxe-checklist">
+<ul>
+<li>I have read the full invitation for notes on dress</li>
+<li>I have considered the time, venue and season</li>
+<li>My outfit fits well and is clean and pressed</li>
+<li>My shoes are polished and comfortable</li>
+<li>I have kept accessories simple</li>
+<li>I have asked the host if anything is unclear</li>
+</ul>
 </div>
 
 ## Final thoughts

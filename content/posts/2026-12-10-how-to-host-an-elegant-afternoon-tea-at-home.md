@@ -103,14 +103,16 @@ Afternoon tea can take many forms.
 
 ## A host’s checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen a date, time and guest list
-- I have asked about dietary needs and allergies
-- I have chosen two or three teas
-- I have planned a simple menu of sandwiches, scones and sweets
-- I have prepared as much as possible in advance
-- The table is set with cups, plates and napkins
-- I have left time to enjoy the afternoon myself
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen a date, time and guest list</li>
+<li>I have asked about dietary needs and allergies</li>
+<li>I have chosen two or three teas</li>
+<li>I have planned a simple menu of sandwiches, scones and sweets</li>
+<li>I have prepared as much as possible in advance</li>
+<li>The table is set with cups, plates and napkins</li>
+<li>I have left time to enjoy the afternoon myself</li>
+</ul>
 </div>
 
 ## Final thoughts

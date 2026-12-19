@@ -92,13 +92,15 @@ For children, keep visits short, include something hands-on and let them choose 
 
 ## A museum-visit checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have chosen a few things I want to see
-- I have checked opening hours, tickets and rules
-- I am wearing comfortable shoes and carrying very little
-- I plan to look slowly and take a break
-- I will read the labels after looking
-- I know when to stop
+<div class="luxe-checklist">
+<ul>
+<li>I have chosen a few things I want to see</li>
+<li>I have checked opening hours, tickets and rules</li>
+<li>I am wearing comfortable shoes and carrying very little</li>
+<li>I plan to look slowly and take a break</li>
+<li>I will read the labels after looking</li>
+<li>I know when to stop</li>
+</ul>
 </div>
 
 ## Final thoughts

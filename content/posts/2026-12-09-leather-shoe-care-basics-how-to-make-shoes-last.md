@@ -112,14 +112,16 @@ Repairing early is cheaper and keeps the shoe in better condition. A good cobble
 
 ## A shoe-care checklist
 
-<div class="luxe-checklist" markdown="1">
-- I rotate my shoes and give each pair a day to rest
-- I use shoe trees after each wear
-- I brush off dust and clean gently
-- I condition and polish sparingly
-- I dry wet shoes naturally and never with heat
-- I store them in a dry, ventilated place
-- I take worn soles and heels to a cobbler early
+<div class="luxe-checklist">
+<ul>
+<li>I rotate my shoes and give each pair a day to rest</li>
+<li>I use shoe trees after each wear</li>
+<li>I brush off dust and clean gently</li>
+<li>I condition and polish sparingly</li>
+<li>I dry wet shoes naturally and never with heat</li>
+<li>I store them in a dry, ventilated place</li>
+<li>I take worn soles and heels to a cobbler early</li>
+</ul>
 </div>
 
 ## Final thoughts

@@ -76,14 +76,16 @@ A system only works if it is easy to keep.
 
 ## A wardrobe checklist
 
-<div class="luxe-checklist" markdown="1">
-- I have emptied the wardrobe and edited honestly
-- Clothes are grouped by type and colour
-- Knitwear is folded, and tailoring is on shaped hangers
-- Shoes and bags are stored with their shape supported
-- Out-of-season items are clean and stored in breathable containers
-- I have a pile for repairs and a plan to deal with it
-- I have a simple routine to keep it tidy
+<div class="luxe-checklist">
+<ul>
+<li>I have emptied the wardrobe and edited honestly</li>
+<li>Clothes are grouped by type and colour</li>
+<li>Knitwear is folded, and tailoring is on shaped hangers</li>
+<li>Shoes and bags are stored with their shape supported</li>
+<li>Out-of-season items are clean and stored in breathable containers</li>
+<li>I have a pile for repairs and a plan to deal with it</li>
+<li>I have a simple routine to keep it tidy</li>
+</ul>
 </div>
 
 ## Final thoughts

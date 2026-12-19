@@ -103,14 +103,16 @@ Pre-owned and vintage jewellery can offer character and value. Buy from sellers 
 
 ## A jewellery checklist
 
-<div class="luxe-checklist" markdown="1">
-- I know the metal and, if relevant, the karat or hallmark
-- I have chosen pieces I will wear every day
-- I have checked the clasps, settings and finish
-- I know the return policy
-- I know how to clean and store each piece
-- I have considered skin sensitivities
-- I take jewellery off for swimming, exercise and cleaning
+<div class="luxe-checklist">
+<ul>
+<li>I know the metal and, if relevant, the karat or hallmark</li>
+<li>I have chosen pieces I will wear every day</li>
+<li>I have checked the clasps, settings and finish</li>
+<li>I know the return policy</li>
+<li>I know how to clean and store each piece</li>
+<li>I have considered skin sensitivities</li>
+<li>I take jewellery off for swimming, exercise and cleaning</li>
+</ul>
 </div>
 
 ## Final thoughts

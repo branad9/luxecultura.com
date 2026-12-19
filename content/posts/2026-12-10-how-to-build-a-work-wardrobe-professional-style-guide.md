@@ -116,14 +116,16 @@ Choose your outfits for the week on Sunday evening, or lay out tomorrow’s clot
 
 ## A work-wardrobe checklist
 
-<div class="luxe-checklist" markdown="1">
-- I know my workplace dress code
-- I have a palette of two or three neutrals and an accent
-- I have a core set of tops, bottoms, layers and shoes that mix
-- The fit works on the shoulders, sleeves and hems
-- The fabrics look smart and feel comfortable
-- I know how to care for and repair each piece
-- Every piece works with at least three others
+<div class="luxe-checklist">
+<ul>
+<li>I know my workplace dress code</li>
+<li>I have a palette of two or three neutrals and an accent</li>
+<li>I have a core set of tops, bottoms, layers and shoes that mix</li>
+<li>The fit works on the shoulders, sleeves and hems</li>
+<li>The fabrics look smart and feel comfortable</li>
+<li>I know how to care for and repair each piece</li>
+<li>Every piece works with at least three others</li>
+</ul>
 </div>
 
 ## Final thoughts
